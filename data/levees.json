@@ -1,11 +1,11 @@
 {
-  "mis_a_jour": "2026-11-28T16:25:35+00:00",
+  "mis_a_jour": "2026-11-29T15:52:55+00:00",
   "attribution": "Données : Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu",
   "sources": [
     {
       "nom": "Tech.eu",
       "etat": "ok",
-      "levees": 27
+      "levees": 25
     },
     {
       "nom": "FrenchWeb",
@@ -21,8 +21,9 @@
     },
     {
       "nom": "EU-Startups",
-      "etat": "erreur",
-      "detail": "HTTPError: HTTP Error 403: Forbidden"
+      "etat": "ok",
+      "articles_lus": 10,
+      "articles_levees": 9
     },
     {
       "nom": "Sifted",
@@ -54,7 +55,13 @@
       "confiance": "high",
       "lien": "https://funding.tech.eu/deals/5B8D0BDC-E1E6-4DA0-A759-E95AE5E44D2C",
       "vue_le": "2026-11-26",
-      "presse": []
+      "presse": [
+        {
+          "source": "EU-Startups",
+          "titre": "Zurich-based nextesy raises €9.48 million to put business administration on autopilot with AI agents",
+          "lien": "https://www.eu-startups.com/2026/11/zurich-based-nextesy-raises-e9-48-million-to-put-business-administration-on-autopilot-with-ai-agents/"
+        }
+      ]
     },
     {
       "id": "0D90CF32-1164-420F-942F-4CAA5CCBF4B4",
@@ -76,6 +83,11 @@
       "lien": "https://funding.tech.eu/deals/0D90CF32-1164-420F-942F-4CAA5CCBF4B4",
       "vue_le": "2026-11-26",
       "presse": [
+        {
+          "source": "EU-Startups",
+          "titre": "Profitable French startup Korben raises €10.2 million to give Europe control over its robots’ brains",
+          "lien": "https://www.eu-startups.com/2026/11/profitable-french-startup-korben-raises-e10-2-million-to-give-europe-control-over-its-robots-brains/"
+        },
         {
           "source": "Maddyness",
           "titre": "Korben lève 10 millions d’euros pour devenir le «cerveau» européen de la robotique",
@@ -106,7 +118,13 @@
       "confiance": "high",
       "lien": "https://funding.tech.eu/deals/A1C9E6E8-95EE-4E36-AEFE-6D9137B8D234",
       "vue_le": "2026-11-25",
-      "presse": []
+      "presse": [
+        {
+          "source": "EU-Startups",
+          "titre": "Swiss startup Synature secures €5.48 million to turn animal sounds into actionable biodiversity data using AI",
+          "lien": "https://www.eu-startups.com/2026/11/swiss-startup-synature-secures-e5-48-million-to-turn-animal-sounds-into-actionable-biodiversity-data-using-ai/"
+        }
+      ]
     },
     {
       "id": "4F673829-9A35-4C23-93A4-67F252030981",
@@ -2453,6 +2471,14 @@
   ],
   "presse_seule": [
     {
+      "date": "2026-11-26",
+      "titre": "Munich-based Starforge launches with €6.6 million to mass-produce compact nuclear fusion reactors",
+      "source": "EU-Startups",
+      "lien": "https://www.eu-startups.com/2026/11/munich-based-starforge-launches-with-e6-6-million-to-mass-produce-compact-nuclear-fusion-reactors/",
+      "montant_texte": "€6.6 million",
+      "montant_eur_estime": 6600000
+    },
+    {
       "date": "2026-11-23",
       "titre": "Capital-risque : ce que les fonds se disputent, du premier chèque à la sortie",
       "source": "FrenchWeb",
@@ -2611,33 +2637,72 @@
       "lien": "https://www.eu-startups.com/2026/10/nvidia-is-investing-heavily-into-europe-why-now/",
       "montant_texte": null,
       "montant_eur_estime": null
-    },
-    {
-      "date": "2026-10-14",
-      "titre": "Nvidia investit dans DOCTOLIB : retour sur une success story française",
-      "source": "FrenchWeb",
-      "lien": "https://www.frenchweb.fr/nvidia-investit-dans-doctolib-retour-sur-une-success-story-francaise/463926",
-      "montant_texte": null,
-      "montant_eur_estime": null
-    },
-    {
-      "date": "2026-10-14",
-      "titre": "Nvidia investit dans DOCTOLIB : retour sur une success story française",
-      "source": "FrenchWeb",
-      "lien": "https://www.frenchweb.fr/nvidia-investit-dans-doctolib-retour-sur-une-success-story-francaise/463926?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-      "montant_texte": null,
-      "montant_eur_estime": null
-    },
-    {
-      "date": "2026-10-14",
-      "titre": "NVIDIA plans minority investments in four French startups as European tech commitment nears €9 billion",
-      "source": "EU-Startups",
-      "lien": "https://www.eu-startups.com/2026/10/nvidia-plans-minority-investments-in-four-french-startups-as-european-tech-commitment-nears-e9-billion/",
-      "montant_texte": "€9 billion",
-      "montant_eur_estime": 9000000000
     }
   ],
   "articles": [
+    {
+      "source": "EU-Startups",
+      "titre": "Zurich-based nextesy raises €9.48 million to put business administration on autopilot with AI agents",
+      "lien": "https://www.eu-startups.com/2026/11/zurich-based-nextesy-raises-e9-48-million-to-put-business-administration-on-autopilot-with-ai-agents/",
+      "date": "2026-11-27",
+      "montant_texte": "€9.48 million",
+      "montant_eur_estime": 9480000,
+      "pays_ok": true
+    },
+    {
+      "source": "EU-Startups",
+      "titre": "Profitable French startup Korben raises €10.2 million to give Europe control over its robots’ brains",
+      "lien": "https://www.eu-startups.com/2026/11/profitable-french-startup-korben-raises-e10-2-million-to-give-europe-control-over-its-robots-brains/",
+      "date": "2026-11-27",
+      "montant_texte": "€10.2 million",
+      "montant_eur_estime": 10200000,
+      "pays_ok": true
+    },
+    {
+      "source": "EU-Startups",
+      "titre": "Lisbon’s Lampsy Health raises €1.1 million for its AI bedside lamp that detects epileptic seizures during sleep",
+      "lien": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
+      "date": "2026-11-27",
+      "montant_texte": "€1.1 million",
+      "montant_eur_estime": 1100000,
+      "pays_ok": false
+    },
+    {
+      "source": "EU-Startups",
+      "titre": "Dutch startup SPCTR raises €2.8 million to bring real-time tumour margin assessment to cancer surgery",
+      "lien": "https://www.eu-startups.com/2026/11/dutch-startup-spctr-raises-e2-8-million-to-bring-real-time-tumour-margin-assessment-to-cancer-surgery/",
+      "date": "2026-11-27",
+      "montant_texte": "€2.8 million",
+      "montant_eur_estime": 2800000,
+      "pays_ok": false
+    },
+    {
+      "source": "EU-Startups",
+      "titre": "Warsaw-based WaterSense secures €5.75 million to make sense of Europe’s water using AI and satellite data",
+      "lien": "https://www.eu-startups.com/2026/11/warsaw-based-watersense-secures-e5-75-million-to-build-and-scale-water-intelligence-infrastructure-across-europe/",
+      "date": "2026-11-26",
+      "montant_texte": "€5.75 million",
+      "montant_eur_estime": 5750000,
+      "pays_ok": false
+    },
+    {
+      "source": "EU-Startups",
+      "titre": "Swiss startup Synature secures €5.48 million to turn animal sounds into actionable biodiversity data using AI",
+      "lien": "https://www.eu-startups.com/2026/11/swiss-startup-synature-secures-e5-48-million-to-turn-animal-sounds-into-actionable-biodiversity-data-using-ai/",
+      "date": "2026-11-26",
+      "montant_texte": "€5.48 million",
+      "montant_eur_estime": 5480000,
+      "pays_ok": true
+    },
+    {
+      "source": "EU-Startups",
+      "titre": "Munich-based Starforge launches with €6.6 million to mass-produce compact nuclear fusion reactors",
+      "lien": "https://www.eu-startups.com/2026/11/munich-based-starforge-launches-with-e6-6-million-to-mass-produce-compact-nuclear-fusion-reactors/",
+      "date": "2026-11-26",
+      "montant_texte": "€6.6 million",
+      "montant_eur_estime": 6600000,
+      "pays_ok": true
+    },
     {
       "source": "Maddyness",
       "titre": "Korben lève 10 millions d’euros pour devenir le «cerveau» européen de la robotique",
@@ -2672,6 +2737,24 @@
       "date": "2026-11-26",
       "montant_texte": "$33bn",
       "montant_eur_estime": 29370000000,
+      "pays_ok": false
+    },
+    {
+      "source": "EU-Startups",
+      "titre": "ARK Capture Solutions raises over €5.4 million to scale all-electric CO2 capture from industrial flue gases",
+      "lien": "https://www.eu-startups.com/2026/11/ark-capture-solutions-raises-over-e5-4-million-to-scale-all-electric-co2-capture-from-industrial-flue-gases/",
+      "date": "2026-11-26",
+      "montant_texte": "€5.4 million",
+      "montant_eur_estime": 5400000,
+      "pays_ok": false
+    },
+    {
+      "source": "EU-Startups",
+      "titre": "Salvia BioElectronics secures €25 million from EIB to tackle resistant migraine with ultra-thin implants",
+      "lien": "https://www.eu-startups.com/2026/11/eindhovens-salvia-bioelectronics-secures-e25-million-from-eib-to-tackle-resistant-migraine-with-ultra-thin-implants/",
+      "date": "2026-11-25",
+      "montant_texte": "€25 million",
+      "montant_eur_estime": 25000000,
       "pays_ok": false
     },
     {
@@ -4355,78 +4438,6 @@
       "date": "2026-10-15",
       "montant_texte": "$5m",
       "montant_eur_estime": 4450000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Warsaw’s Coding Giants secures up to €6 million to expand its STEM education platform beyond Europe",
-      "lien": "https://www.eu-startups.com/2026/10/warsaws-coding-giants-secures-up-to-e6-million-to-expand-its-stem-education-platform-beyond-europe/",
-      "date": "2026-10-14",
-      "montant_texte": "€6 million",
-      "montant_eur_estime": 6000000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Spain’s full-stack quantum computing company Qilimanjaro Quantum Tech completes €19.6 million Series A first close",
-      "lien": "https://www.eu-startups.com/2026/10/barcelonas-full-stack-quantum-computing-company-qilimanjaro-quantum-tech-completes-e19-6-million-first-close-of-its-series-a/",
-      "date": "2026-10-14",
-      "montant_texte": "€19.6 million",
-      "montant_eur_estime": 19600000,
-      "pays_ok": false
-    },
-    {
-      "source": "FrenchWeb",
-      "titre": "Nvidia investit dans DOCTOLIB : retour sur une success story française",
-      "lien": "https://www.frenchweb.fr/nvidia-investit-dans-doctolib-retour-sur-une-success-story-francaise/463926",
-      "date": "2026-10-14",
-      "montant_texte": null,
-      "montant_eur_estime": null,
-      "pays_ok": true
-    },
-    {
-      "source": "FrenchWeb",
-      "titre": "Nvidia investit dans DOCTOLIB : retour sur une success story française",
-      "lien": "https://www.frenchweb.fr/nvidia-investit-dans-doctolib-retour-sur-une-success-story-francaise/463926?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-      "date": "2026-10-14",
-      "montant_texte": null,
-      "montant_eur_estime": null,
-      "pays_ok": true
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "New unicorn alert! Skeleton Technologies lands multi-million funding to expand AI infrastructure in the US",
-      "lien": "https://www.eu-startups.com/2026/10/new-unicorn-alert-estonias-skeleton-technologies-lands-multi-million-funding-to-expand-ai-infrastructure-in-the-us/",
-      "date": "2026-10-14",
-      "montant_texte": "€899 million",
-      "montant_eur_estime": 899000000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "NVIDIA plans minority investments in four French startups as European tech commitment nears €9 billion",
-      "lien": "https://www.eu-startups.com/2026/10/nvidia-plans-minority-investments-in-four-french-startups-as-european-tech-commitment-nears-e9-billion/",
-      "date": "2026-10-14",
-      "montant_texte": "€9 billion",
-      "montant_eur_estime": 9000000000,
-      "pays_ok": true
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Helsinki’s Ambio raises €5.1 million to scale its AI-powered recycled plastics procurement platform",
-      "lien": "https://www.eu-startups.com/2026/10/helsinkis-ambio-raises-e5-1-million-to-scale-its-ai-powered-recycled-plastics-procurement-platform/",
-      "date": "2026-10-14",
-      "montant_texte": "€5.1 million",
-      "montant_eur_estime": 5100000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "FLÆ Robotics raises over €1 million in Seed funding to develop its AI hospitality agent",
-      "lien": "https://www.eu-startups.com/2026/10/flae-robotics-raises-over-e1-million-in-seed-funding-to-develop-its-ai-hospitality-agent/",
-      "date": "2026-10-14",
-      "montant_texte": "€1 million",
-      "montant_eur_estime": 1000000,
       "pays_ok": false
     }
   ]
