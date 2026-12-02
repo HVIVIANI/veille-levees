@@ -1,17 +1,17 @@
 {
-  "mis_a_jour": "2026-11-30T20:31:52+00:00",
+  "mis_a_jour": "2026-12-02T03:38:31+00:00",
   "attribution": "Données : Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu",
   "sources": [
     {
       "nom": "Tech.eu",
       "etat": "ok",
-      "levees": 25
+      "levees": 27
     },
     {
       "nom": "FrenchWeb",
       "etat": "ok",
       "articles_lus": 30,
-      "articles_levees": 2
+      "articles_levees": 4
     },
     {
       "nom": "Maddyness",
@@ -28,10 +28,71 @@
       "nom": "Sifted",
       "etat": "ok",
       "articles_lus": 24,
-      "articles_levees": 3
+      "articles_levees": 4
     }
   ],
   "levees": [
+    {
+      "id": "7DF5B197-2C02-46AA-A69D-FBC51BE4FE93",
+      "date": "2026-12-01",
+      "entreprise": "Visium",
+      "pays": "Switzerland",
+      "ville": "Lausanne",
+      "secteurs": [
+        "AI"
+      ],
+      "montant_eur": 8251582,
+      "stade": "Other",
+      "investisseurs": [
+        "Peter Lindholm",
+        "Sam Bourton",
+        "Concentric",
+        "Thomas Wolf",
+        "Peter Sarlin",
+        "Columbus Venture Partners"
+      ],
+      "source": "tech.eu",
+      "confiance": "high",
+      "lien": "https://funding.tech.eu/deals/7DF5B197-2C02-46AA-A69D-FBC51BE4FE93",
+      "vue_le": "2026-12-02",
+      "presse": []
+    },
+    {
+      "id": "6DD2B68D-5C11-444B-8EB8-7C2D2DDAD187",
+      "date": "2026-12-01",
+      "entreprise": "Quandela",
+      "pays": "France",
+      "ville": "Marcoussis",
+      "secteurs": [
+        "Deeptech"
+      ],
+      "montant_eur": 130000000,
+      "stade": "Other",
+      "investisseurs": [
+        "Firgun Ventures",
+        "King William Street",
+        "ALC Capital",
+        "Equans",
+        "574 Invest",
+        "Habert Dassault Finance"
+      ],
+      "source": "tech.eu",
+      "confiance": "high",
+      "lien": "https://funding.tech.eu/deals/6DD2B68D-5C11-444B-8EB8-7C2D2DDAD187",
+      "vue_le": "2026-12-02",
+      "presse": [
+        {
+          "source": "Maddyness",
+          "titre": "Quantique : Quandela lève 130 millions d’euros pour changer de dimension",
+          "lien": "https://www.maddyness.com/2026/12/01/quantique-quandela-leve-130-millions-deuros-pour-changer-de-dimension/"
+        },
+        {
+          "source": "FrenchWeb",
+          "titre": "QUANDELA lève 130 millions d’euros. Jusqu’où ce tour peut-il l’emmener ?",
+          "lien": "https://www.frenchweb.fr/quandela-leve-130-millions-d-euros-jusqu-ou-ce-tour-peut-il-l-emmener/900000081?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
+        }
+      ]
+    },
     {
       "id": "5B8D0BDC-E1E6-4DA0-A759-E95AE5E44D2C",
       "date": "2026-11-26",
@@ -1037,13 +1098,7 @@
       "confiance": "high",
       "lien": "https://funding.tech.eu/deals/630E3F9D-FB84-4DE4-AA7C-5C40BB9811EE",
       "vue_le": "2026-10-17",
-      "presse": [
-        {
-          "source": "EU-Startups",
-          "titre": "Strasbourg-founded Goodweek raises €10.69 million to become the AI Manager for SMBs",
-          "lien": "https://www.eu-startups.com/2026/10/strasbourg-founded-goodweek-raises-e10-69-million-to-become-the-ai-manager-for-smbs/"
-        }
-      ]
+      "presse": []
     },
     {
       "id": "A7151620-02A2-47A7-AB7E-1F767A6E1DC9",
@@ -2449,6 +2504,22 @@
   ],
   "presse_seule": [
     {
+      "date": "2026-12-01",
+      "titre": "OOAK vend aux laboratoires d’IA les processus de travail des entreprises",
+      "source": "FrenchWeb",
+      "lien": "https://www.frenchweb.fr/ooak-vend-aux-laboratoires-d-ia-les-processus-de-travail-des-entreprises/900000084?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+      "montant_texte": null,
+      "montant_eur_estime": null
+    },
+    {
+      "date": "2026-12-01",
+      "titre": "D’edjing à SwipeWipe, MWM reprend le contrôle avec un LBO de 150 millions de dollars",
+      "source": "FrenchWeb",
+      "lien": "https://www.frenchweb.fr/d-edjing-a-swipewipe-mwm-reprend-le-controle-avec-un-lbo-de-150-millions-de-dollars/900000083?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+      "montant_texte": "150 millions de dollars",
+      "montant_eur_estime": 133500000
+    },
+    {
       "date": "2026-11-26",
       "titre": "Munich-based Starforge launches with €6.6 million to mass-produce compact nuclear fusion reactors",
       "source": "EU-Startups",
@@ -2610,6 +2681,51 @@
     }
   ],
   "articles": [
+    {
+      "source": "Sifted",
+      "titre": "Reonic raises €40m Series B to supercharge green energy rollout with AI",
+      "lien": "https://sifted.eu/articles/exclusive-reonic-raises-40-million-in-series-b-backed-by-lazard-elaia-capital-and-acton-capital/",
+      "date": "2026-12-01",
+      "montant_texte": "€40m",
+      "montant_eur_estime": 40000000,
+      "pays_ok": false
+    },
+    {
+      "source": "Maddyness",
+      "titre": "Quantique : Quandela lève 130 millions d’euros pour changer de dimension",
+      "lien": "https://www.maddyness.com/2026/12/01/quantique-quandela-leve-130-millions-deuros-pour-changer-de-dimension/",
+      "date": "2026-12-01",
+      "montant_texte": "130 millions d’euros",
+      "montant_eur_estime": 130000000,
+      "pays_ok": true
+    },
+    {
+      "source": "FrenchWeb",
+      "titre": "QUANDELA lève 130 millions d’euros. Jusqu’où ce tour peut-il l’emmener ?",
+      "lien": "https://www.frenchweb.fr/quandela-leve-130-millions-d-euros-jusqu-ou-ce-tour-peut-il-l-emmener/900000081?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+      "date": "2026-12-01",
+      "montant_texte": "130 millions d’euros",
+      "montant_eur_estime": 130000000,
+      "pays_ok": true
+    },
+    {
+      "source": "FrenchWeb",
+      "titre": "OOAK vend aux laboratoires d’IA les processus de travail des entreprises",
+      "lien": "https://www.frenchweb.fr/ooak-vend-aux-laboratoires-d-ia-les-processus-de-travail-des-entreprises/900000084?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+      "date": "2026-12-01",
+      "montant_texte": null,
+      "montant_eur_estime": null,
+      "pays_ok": true
+    },
+    {
+      "source": "FrenchWeb",
+      "titre": "D’edjing à SwipeWipe, MWM reprend le contrôle avec un LBO de 150 millions de dollars",
+      "lien": "https://www.frenchweb.fr/d-edjing-a-swipewipe-mwm-reprend-le-controle-avec-un-lbo-de-150-millions-de-dollars/900000083?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+      "date": "2026-12-01",
+      "montant_texte": "150 millions de dollars",
+      "montant_eur_estime": 133500000,
+      "pays_ok": true
+    },
     {
       "source": "EU-Startups",
       "titre": "Zurich-based nextesy raises €9.48 million to put business administration on autopilot with AI agents",
@@ -4255,60 +4371,6 @@
       "date": "2026-10-19",
       "montant_texte": "€1 million",
       "montant_eur_estime": 1000000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Strasbourg-founded Goodweek raises €10.69 million to become the AI Manager for SMBs",
-      "lien": "https://www.eu-startups.com/2026/10/strasbourg-founded-goodweek-raises-e10-69-million-to-become-the-ai-manager-for-smbs/",
-      "date": "2026-10-16",
-      "montant_texte": "€10.69 million",
-      "montant_eur_estime": 10690000,
-      "pays_ok": true
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Oxford spin-out OMass Therapeutics lands €275 million to bring novel small-molecule therapies closer to patients",
-      "lien": "https://www.eu-startups.com/2026/10/oxford-spin-out-omass-therapeutics-lands-e275-million-to-bring-novel-small-molecule-therapies-closer-to-patients/",
-      "date": "2026-10-16",
-      "montant_texte": "€275 million",
-      "montant_eur_estime": 275000000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Norwegian open banking provider Neonomics secures €3.56 million after cutting operating costs by nearly half",
-      "lien": "https://www.eu-startups.com/2026/10/norwegian-open-banking-provider-neonomics-secures-e3-56-million-after-cutting-operating-costs-by-nearly-half/",
-      "date": "2026-10-16",
-      "montant_texte": "€3.56 million",
-      "montant_eur_estime": 3560000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "New treatment for inflammatory bowel disease lands Microbiotica €42 million",
-      "lien": "https://www.eu-startups.com/2026/10/new-treatment-for-inflammatory-bowel-disease-lands-microbiotica-e42-million/",
-      "date": "2026-10-16",
-      "montant_texte": "€42 million",
-      "montant_eur_estime": 42000000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "London’s Unravel Health raises €2.96 million to help women track hormones at home with a palm-sized lab",
-      "lien": "https://www.eu-startups.com/2026/10/londons-unravel-health-raises-e2-96-million-to-help-women-track-hormones-at-home-with-a-palm-sized-lab/",
-      "date": "2026-10-16",
-      "montant_texte": "€2.96 million",
-      "montant_eur_estime": 2960000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Dublin-based LearnUpon secures €44.5 million to scale its agentic learning platform",
-      "lien": "https://www.eu-startups.com/2026/10/dublin-based-learnupon-secures-e44-5-million-to-scale-its-agentic-learning-platform/",
-      "date": "2026-10-16",
-      "montant_texte": "€44.5 million",
-      "montant_eur_estime": 44500000,
       "pays_ok": false
     }
   ]
