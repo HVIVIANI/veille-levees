@@ -1,23 +1,23 @@
 {
-  "mis_a_jour": "2026-12-02T05:01:44+00:00",
+  "mis_a_jour": "2026-12-03T08:18:54+00:00",
   "attribution": "Données : Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu",
   "sources": [
     {
       "nom": "Tech.eu",
       "etat": "ok",
-      "levees": 27
+      "levees": 29
     },
     {
       "nom": "FrenchWeb",
       "etat": "ok",
       "articles_lus": 30,
-      "articles_levees": 4
+      "articles_levees": 3
     },
     {
       "nom": "Maddyness",
       "etat": "ok",
       "articles_lus": 10,
-      "articles_levees": 1
+      "articles_levees": 2
     },
     {
       "nom": "EU-Startups",
@@ -28,10 +28,80 @@
       "nom": "Sifted",
       "etat": "ok",
       "articles_lus": 24,
-      "articles_levees": 4
+      "articles_levees": 2
     }
   ],
   "levees": [
+    {
+      "id": "941FF254-0D33-4F39-B819-19236077BD1B",
+      "date": "2026-12-02",
+      "entreprise": "Zero Industries",
+      "pays": "France",
+      "ville": "Toulouse",
+      "secteurs": [
+        "Cybersecurity",
+        "Defence"
+      ],
+      "montant_eur": 3200000,
+      "stade": "Seed",
+      "investisseurs": [
+        "Expeditions"
+      ],
+      "source": "techfundingnews.com",
+      "confiance": "high",
+      "lien": "https://funding.tech.eu/deals/941FF254-0D33-4F39-B819-19236077BD1B",
+      "vue_le": "2026-12-03",
+      "presse": []
+    },
+    {
+      "id": "5A66420B-2BC3-4676-B728-A709B6772D71",
+      "date": "2026-12-02",
+      "entreprise": "Initiativ",
+      "pays": "France",
+      "ville": "Paris",
+      "secteurs": [
+        "Fintech"
+      ],
+      "montant_eur": 4000000,
+      "stade": "Other",
+      "investisseurs": [
+        "U-Investors",
+        "Kima Ventures",
+        "Holmarcom Group",
+        "Vireo Ventures",
+        "ISAI",
+        "Peugeot family's investment vehicle"
+      ],
+      "source": "tech.eu",
+      "confiance": "high",
+      "lien": "https://funding.tech.eu/deals/5A66420B-2BC3-4676-B728-A709B6772D71",
+      "vue_le": "2026-12-03",
+      "presse": [
+        {
+          "source": "Sifted",
+          "titre": "Initiativ raises €4m to give commodity trading its 'Revolut moment'",
+          "lien": "https://sifted.eu/articles/initiativ-e4m-seed/"
+        }
+      ]
+    },
+    {
+      "id": "8A7CE6AD-66A4-4986-8FEF-B18D4C56A93F",
+      "date": "2026-12-02",
+      "entreprise": "3Deus Dynamics",
+      "pays": "France",
+      "ville": "Rillieux-La-Pape",
+      "secteurs": [
+        "Deeptech"
+      ],
+      "montant_eur": 16000000,
+      "stade": "Other",
+      "investisseurs": [],
+      "source": "maddyness.com",
+      "confiance": "high",
+      "lien": "https://funding.tech.eu/deals/8A7CE6AD-66A4-4986-8FEF-B18D4C56A93F",
+      "vue_le": "2026-12-03",
+      "presse": []
+    },
     {
       "id": "7DF5B197-2C02-46AA-A69D-FBC51BE4FE93",
       "date": "2026-12-01",
@@ -92,6 +162,26 @@
           "lien": "https://www.frenchweb.fr/quandela-leve-130-millions-d-euros-jusqu-ou-ce-tour-peut-il-l-emmener/900000081?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
         }
       ]
+    },
+    {
+      "id": "30F97CBC-9A1A-4516-86EA-A96E8A351FFF",
+      "date": "2026-12-01",
+      "entreprise": "Mwm",
+      "pays": "France",
+      "ville": "Franceau",
+      "secteurs": [
+        "Media"
+      ],
+      "montant_eur": 137526359,
+      "stade": "Other",
+      "investisseurs": [
+        "Agila Capital"
+      ],
+      "source": "tech.eu",
+      "confiance": "high",
+      "lien": "https://funding.tech.eu/deals/30F97CBC-9A1A-4516-86EA-A96E8A351FFF",
+      "vue_le": "2026-12-03",
+      "presse": []
     },
     {
       "id": "5B8D0BDC-E1E6-4DA0-A759-E95AE5E44D2C",
@@ -2504,6 +2594,22 @@
   ],
   "presse_seule": [
     {
+      "date": "2026-12-02",
+      "titre": "Tolergyx lève 8 millions d’euros pour développer un traitement contre l’allergie à l’arachide",
+      "source": "Maddyness",
+      "lien": "https://www.maddyness.com/2026/12/02/tolergyx-leve-8-millions-deuros-pour-developper-un-traitement-contre-lallergie-a-larachide/",
+      "montant_texte": "8 millions d’euros",
+      "montant_eur_estime": 8000000
+    },
+    {
+      "date": "2026-12-02",
+      "titre": "Thermosphr lève 9 millions d’euros pour accélérer le pilotage énergétique des bâtiments grâce à l’IA",
+      "source": "Maddyness",
+      "lien": "https://www.maddyness.com/2026/12/02/thermosphr-leve-9-millions-deuros-pour-accelerer-le-pilotage-energetique-des-batiments-grace-a-lia/",
+      "montant_texte": "9 millions d’euros",
+      "montant_eur_estime": 9000000
+    },
+    {
       "date": "2026-12-01",
       "titre": "OOAK vend aux laboratoires d’IA les processus de travail des entreprises",
       "source": "FrenchWeb",
@@ -2681,6 +2787,33 @@
     }
   ],
   "articles": [
+    {
+      "source": "Maddyness",
+      "titre": "Tolergyx lève 8 millions d’euros pour développer un traitement contre l’allergie à l’arachide",
+      "lien": "https://www.maddyness.com/2026/12/02/tolergyx-leve-8-millions-deuros-pour-developper-un-traitement-contre-lallergie-a-larachide/",
+      "date": "2026-12-02",
+      "montant_texte": "8 millions d’euros",
+      "montant_eur_estime": 8000000,
+      "pays_ok": true
+    },
+    {
+      "source": "Maddyness",
+      "titre": "Thermosphr lève 9 millions d’euros pour accélérer le pilotage énergétique des bâtiments grâce à l’IA",
+      "lien": "https://www.maddyness.com/2026/12/02/thermosphr-leve-9-millions-deuros-pour-accelerer-le-pilotage-energetique-des-batiments-grace-a-lia/",
+      "date": "2026-12-02",
+      "montant_texte": "9 millions d’euros",
+      "montant_eur_estime": 9000000,
+      "pays_ok": true
+    },
+    {
+      "source": "Sifted",
+      "titre": "Initiativ raises €4m to give commodity trading its 'Revolut moment'",
+      "lien": "https://sifted.eu/articles/initiativ-e4m-seed/",
+      "date": "2026-12-02",
+      "montant_texte": "€4m",
+      "montant_eur_estime": 4000000,
+      "pays_ok": false
+    },
     {
       "source": "Sifted",
       "titre": "Reonic raises €40m Series B to supercharge green energy rollout with AI",
