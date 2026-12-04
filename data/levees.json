@@ -1,17 +1,17 @@
 {
-  "mis_a_jour": "2026-12-03T09:28:16+00:00",
+  "mis_a_jour": "2026-12-04T15:23:03+00:00",
   "attribution": "Données : Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu",
   "sources": [
     {
       "nom": "Tech.eu",
       "etat": "ok",
-      "levees": 29
+      "levees": 35
     },
     {
       "nom": "FrenchWeb",
       "etat": "ok",
       "articles_lus": 30,
-      "articles_levees": 3
+      "articles_levees": 4
     },
     {
       "nom": "Maddyness",
@@ -28,10 +28,105 @@
       "nom": "Sifted",
       "etat": "ok",
       "articles_lus": 24,
-      "articles_levees": 2
+      "articles_levees": 3
     }
   ],
   "levees": [
+    {
+      "id": "6C781F49-5F8C-48E2-8A27-72FBF9A546D2",
+      "date": "2026-12-04",
+      "entreprise": "Touwi",
+      "pays": "France",
+      "ville": "Normandy",
+      "secteurs": [
+        "Hardware"
+      ],
+      "montant_eur": 3000000,
+      "stade": "Other",
+      "investisseurs": [
+        "Bpifrance",
+        "Caisse d’Épargne",
+        "Credit Mutel",
+        "Unexo",
+        "Credit Agricole Innovate en Normandie",
+        "NCI"
+      ],
+      "source": "agence-api.ouest-france.fr",
+      "confiance": "low",
+      "lien": "https://funding.tech.eu/deals/6C781F49-5F8C-48E2-8A27-72FBF9A546D2",
+      "vue_le": "2026-12-04",
+      "presse": []
+    },
+    {
+      "id": "08F5185B-9A6A-407D-90D2-1FCE63497832",
+      "date": "2026-12-03",
+      "entreprise": "Silent Waves",
+      "pays": "France",
+      "ville": "Grenoble",
+      "secteurs": [
+        "Deeptech"
+      ],
+      "montant_eur": 8000000,
+      "stade": "Other",
+      "investisseurs": [
+        "Pléiade Venture",
+        "Bpifrance",
+        "French Tech Seed fund"
+      ],
+      "source": "thequantuminsider.com",
+      "confiance": "low",
+      "lien": "https://funding.tech.eu/deals/08F5185B-9A6A-407D-90D2-1FCE63497832",
+      "vue_le": "2026-12-04",
+      "presse": []
+    },
+    {
+      "id": "4F9F5145-009F-4721-BF08-7FA513DB6796",
+      "date": "2026-12-03",
+      "entreprise": "Planted Foods",
+      "pays": "Switzerland",
+      "ville": "Zürich",
+      "secteurs": [
+        "Foodtech"
+      ],
+      "montant_eur": 20000000,
+      "stade": "Debt",
+      "investisseurs": [
+        "European Investment Bank (EIB)"
+      ],
+      "source": "startupticker.ch",
+      "confiance": "high",
+      "lien": "https://funding.tech.eu/deals/4F9F5145-009F-4721-BF08-7FA513DB6796",
+      "vue_le": "2026-12-04",
+      "presse": []
+    },
+    {
+      "id": "312C59C3-B133-4AD8-83DD-B4D374F0910D",
+      "date": "2026-12-03",
+      "entreprise": "Fundora",
+      "pays": "France",
+      "ville": "Paris",
+      "secteurs": [
+        "Fintech"
+      ],
+      "montant_eur": 10000000,
+      "stade": "Other",
+      "investisseurs": [
+        "other French entrepreneurial families",
+        "Pariente family office",
+        "professional investors"
+      ],
+      "source": "maddyness.com",
+      "confiance": "high",
+      "lien": "https://funding.tech.eu/deals/312C59C3-B133-4AD8-83DD-B4D374F0910D",
+      "vue_le": "2026-12-04",
+      "presse": [
+        {
+          "source": "Maddyness",
+          "titre": "Fundora lève 10 millions d'euros pour partir à la conquête des investisseurs américains",
+          "lien": "https://www.maddyness.com/2026/12/03/fundora-leve-10-me-et-veut-partir-a-la-conquete-des-investisseurs-americains/"
+        }
+      ]
+    },
     {
       "id": "941FF254-0D33-4F39-B819-19236077BD1B",
       "date": "2026-12-02",
@@ -164,6 +259,34 @@
       ]
     },
     {
+      "id": "D6714435-35D1-4C69-B793-A01F1CA03D19",
+      "date": "2026-12-01",
+      "entreprise": "OOAK",
+      "pays": "France",
+      "ville": "Paris",
+      "secteurs": [
+        "AI"
+      ],
+      "montant_eur": 3392317,
+      "stade": "Seed",
+      "investisseurs": [
+        "Y Combinator",
+        "Charlie Songhurst",
+        "Paul Graham"
+      ],
+      "source": "finsmes.com",
+      "confiance": "high",
+      "lien": "https://funding.tech.eu/deals/D6714435-35D1-4C69-B793-A01F1CA03D19",
+      "vue_le": "2026-12-04",
+      "presse": [
+        {
+          "source": "FrenchWeb",
+          "titre": "OOAK vend aux laboratoires d’IA les processus de travail des entreprises",
+          "lien": "https://www.frenchweb.fr/ooak-vend-aux-laboratoires-d-ia-les-processus-de-travail-des-entreprises/900000084?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
+        }
+      ]
+    },
+    {
       "id": "30F97CBC-9A1A-4516-86EA-A96E8A351FFF",
       "date": "2026-12-01",
       "entreprise": "Mwm",
@@ -181,6 +304,30 @@
       "confiance": "high",
       "lien": "https://funding.tech.eu/deals/30F97CBC-9A1A-4516-86EA-A96E8A351FFF",
       "vue_le": "2026-12-03",
+      "presse": []
+    },
+    {
+      "id": "7E417EAB-AB83-47DE-B449-CDBB8AF2CF71",
+      "date": "2026-11-30",
+      "entreprise": "Acutronic",
+      "pays": "Switzerland",
+      "ville": "Zurich",
+      "secteurs": [
+        "Cybersecurity",
+        "Defence"
+      ],
+      "montant_eur": 91793648,
+      "stade": "Other",
+      "investisseurs": [
+        "InterAlpen Partners",
+        "ICOR Group",
+        "Hale Capital Partners",
+        "Pictet Alternative Advisors"
+      ],
+      "source": "finsmes.com",
+      "confiance": "high",
+      "lien": "https://funding.tech.eu/deals/7E417EAB-AB83-47DE-B449-CDBB8AF2CF71",
+      "vue_le": "2026-12-04",
       "presse": []
     },
     {
@@ -1154,13 +1301,7 @@
       "confiance": "high",
       "lien": "https://funding.tech.eu/deals/B00FA289-03E5-4124-A869-3A0F4B95A52D",
       "vue_le": "2026-10-21",
-      "presse": [
-        {
-          "source": "EU-Startups",
-          "titre": "Switzerland’s Nouscom bags €120 million to bring innovative cancer immunotherapy closer to clinical trials",
-          "lien": "https://www.eu-startups.com/2026/10/switzerlands-nouscom-bags-e120-million-to-bring-innovative-cancer-immunotherapy-closer-to-clinical-trials/"
-        }
-      ]
+      "presse": []
     },
     {
       "id": "630E3F9D-FB84-4DE4-AA7C-5C40BB9811EE",
@@ -2594,6 +2735,14 @@
   ],
   "presse_seule": [
     {
+      "date": "2026-12-04",
+      "titre": "Avec Genesis AI, la French Tech lève près de 700 millions d’euros en novembre",
+      "source": "Maddyness",
+      "lien": "https://www.maddyness.com/2026/12/04/avec-genesis-ai-la-french-tech-leve-pres-de-700-millions-deuros-en-novembre/",
+      "montant_texte": "700 millions d’euros",
+      "montant_eur_estime": 700000000
+    },
+    {
       "date": "2026-12-02",
       "titre": "Tolergyx lève 8 millions d’euros pour développer un traitement contre l’allergie à l’arachide",
       "source": "Maddyness",
@@ -2608,14 +2757,6 @@
       "lien": "https://www.maddyness.com/2026/12/02/thermosphr-leve-9-millions-deuros-pour-accelerer-le-pilotage-energetique-des-batiments-grace-a-lia/",
       "montant_texte": "9 millions d’euros",
       "montant_eur_estime": 9000000
-    },
-    {
-      "date": "2026-12-01",
-      "titre": "OOAK vend aux laboratoires d’IA les processus de travail des entreprises",
-      "source": "FrenchWeb",
-      "lien": "https://www.frenchweb.fr/ooak-vend-aux-laboratoires-d-ia-les-processus-de-travail-des-entreprises/900000084?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-      "montant_texte": null,
-      "montant_eur_estime": null
     },
     {
       "date": "2026-12-01",
@@ -2787,6 +2928,42 @@
     }
   ],
   "articles": [
+    {
+      "source": "Maddyness",
+      "titre": "Avec Genesis AI, la French Tech lève près de 700 millions d’euros en novembre",
+      "lien": "https://www.maddyness.com/2026/12/04/avec-genesis-ai-la-french-tech-leve-pres-de-700-millions-deuros-en-novembre/",
+      "date": "2026-12-04",
+      "montant_texte": "700 millions d’euros",
+      "montant_eur_estime": 700000000,
+      "pays_ok": true
+    },
+    {
+      "source": "FrenchWeb",
+      "titre": "AIKIDO SECURITY lève 342 millions d'euros : comment Gand a vu grandir un champion européen de la cybersécurité",
+      "lien": "https://www.frenchweb.fr/aikido-security-leve-342-millions-d-euros-comment-gand-a-vu-grandir-un-champion-europeen-de-la-cybersecurite/900000092?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+      "date": "2026-12-04",
+      "montant_texte": "342 millions d'euros",
+      "montant_eur_estime": 342000000,
+      "pays_ok": false
+    },
+    {
+      "source": "Sifted",
+      "titre": "AI rollup Aries Global eyes US acquisitions after $500m raise",
+      "lien": "https://sifted.eu/articles/ai-rollup-aries-us-acquisitions-cybersecurity-fundraise/",
+      "date": "2026-12-04",
+      "montant_texte": "$500m",
+      "montant_eur_estime": 445000000,
+      "pays_ok": false
+    },
+    {
+      "source": "Maddyness",
+      "titre": "Fundora lève 10 millions d'euros pour partir à la conquête des investisseurs américains",
+      "lien": "https://www.maddyness.com/2026/12/03/fundora-leve-10-me-et-veut-partir-a-la-conquete-des-investisseurs-americains/",
+      "date": "2026-12-03",
+      "montant_texte": "10 millions d'euros",
+      "montant_eur_estime": 10000000,
+      "pays_ok": false
+    },
     {
       "source": "Maddyness",
       "titre": "Tolergyx lève 8 millions d’euros pour développer un traitement contre l’allergie à l’arachide",
@@ -4441,69 +4618,6 @@
       "date": "2026-10-20",
       "montant_texte": "€2.9 million",
       "montant_eur_estime": 2900000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Valencia-based Linkener raises €7.5 million to digitise and optimise energy management for businesses",
-      "lien": "https://www.eu-startups.com/2026/10/valencia-based-linkener-raises-e7-5-million-to-digitise-and-optimise-energy-management-for-businesses/",
-      "date": "2026-10-19",
-      "montant_texte": "€7.5 million",
-      "montant_eur_estime": 7500000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Turbine Capital closes €54 million DeepTech fund to connect Nordic startups with industrial leaders",
-      "lien": "https://www.eu-startups.com/2026/10/turbine-capital-closes-e54-million-deeptech-fund-to-connect-nordic-startups-with-industrial-leaders/",
-      "date": "2026-10-19",
-      "montant_texte": "€54 million",
-      "montant_eur_estime": 54000000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Switzerland’s Nouscom bags €120 million to bring innovative cancer immunotherapy closer to clinical trials",
-      "lien": "https://www.eu-startups.com/2026/10/switzerlands-nouscom-bags-e120-million-to-bring-innovative-cancer-immunotherapy-closer-to-clinical-trials/",
-      "date": "2026-10-19",
-      "montant_texte": "€120 million",
-      "montant_eur_estime": 120000000,
-      "pays_ok": true
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Stockholm’s Vessla exits stealth with €2.94 million to bring AI agents to property management",
-      "lien": "https://www.eu-startups.com/2026/10/stockholms-vessla-exits-stealth-with-e2-94-million-to-bring-ai-agents-to-property-management/",
-      "date": "2026-10-19",
-      "montant_texte": "€2.94 million",
-      "montant_eur_estime": 2940000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Spanish VC Enzo Ventures doubles down on early-stage startups with new €20 million fund",
-      "lien": "https://www.eu-startups.com/2026/10/spanish-vc-enzo-ventures-doubles-down-on-early-stage-startups-with-new-e20-million-fund/",
-      "date": "2026-10-19",
-      "montant_texte": "€20 million",
-      "montant_eur_estime": 20000000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Bristol’s Siloton wins €9.98 million Innovate UK contract to develop its handheld eye imaging system",
-      "lien": "https://www.eu-startups.com/2026/10/bristols-siloton-wins-e9-98-million-innovate-uk-contract-to-develop-its-handheld-eye-imaging-system/",
-      "date": "2026-10-19",
-      "montant_texte": "€9.98 million",
-      "montant_eur_estime": 9980000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Amsterdam’s Huppa raises €1 million to build an operating system for class-based gyms and studios",
-      "lien": "https://www.eu-startups.com/2026/10/amsterdams-huppa-raises-e1-million-to-build-an-operating-system-for-class-based-gyms-and-studios/",
-      "date": "2026-10-19",
-      "montant_texte": "€1 million",
-      "montant_eur_estime": 1000000,
       "pays_ok": false
     }
   ]
