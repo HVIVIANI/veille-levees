@@ -1,11 +1,11 @@
 {
-  "mis_a_jour": "2026-12-07T21:01:54+00:00",
+  "mis_a_jour": "2026-12-08T19:06:57+00:00",
   "attribution": "Données : Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu",
   "sources": [
     {
       "nom": "Tech.eu",
       "etat": "ok",
-      "levees": 35
+      "levees": 40
     },
     {
       "nom": "FrenchWeb",
@@ -32,6 +32,147 @@
     }
   ],
   "levees": [
+    {
+      "id": "B3E1906B-244E-4EE5-A1F2-28AD59309644",
+      "date": "2026-12-08",
+      "entreprise": "White Circle",
+      "pays": "France",
+      "ville": "Paris",
+      "secteurs": [
+        "AI"
+      ],
+      "montant_eur": 55319934,
+      "stade": "Series A",
+      "investisseurs": [
+        "QuantumLight",
+        "BoxGroup",
+        "Saga VC",
+        "Bond",
+        "SV Angel",
+        "DST Global Partners",
+        "Abstract VC"
+      ],
+      "source": "tech.eu",
+      "confiance": "high",
+      "lien": "https://funding.tech.eu/deals/B3E1906B-244E-4EE5-A1F2-28AD59309644",
+      "vue_le": "2026-12-08",
+      "presse": [
+        {
+          "source": "Sifted",
+          "titre": "AI safety startup White Circle raises $60m at $500m valuation",
+          "lien": "https://sifted.eu/articles/ai-safety-startup-white-circle-raises-60m-at-500m-valuation/"
+        }
+      ]
+    },
+    {
+      "id": "B9F59EB0-8914-4A7A-BDC0-07FBFE88C7BE",
+      "date": "2026-12-08",
+      "entreprise": "Synhelion",
+      "pays": "Switzerland",
+      "ville": "Chur",
+      "secteurs": [
+        "Cleantech"
+      ],
+      "montant_eur": 22634188,
+      "stade": "Other",
+      "investisseurs": [
+        "Lockheed Martin"
+      ],
+      "source": "startupticker.ch",
+      "confiance": "high",
+      "lien": "https://funding.tech.eu/deals/B9F59EB0-8914-4A7A-BDC0-07FBFE88C7BE",
+      "vue_le": "2026-12-08",
+      "presse": []
+    },
+    {
+      "id": "9A4A25C0-5FC0-4768-8C35-AF50CF7E62F8",
+      "date": "2026-12-08",
+      "entreprise": "Quobly",
+      "pays": "France",
+      "ville": "Paris",
+      "secteurs": [
+        "Deeptech"
+      ],
+      "montant_eur": 25000000,
+      "stade": "Series A",
+      "investisseurs": [
+        "SEALSQ",
+        "ALC Capital",
+        "Bpifrance",
+        "ISALT",
+        "Cnrs",
+        "EIC Fund",
+        "CEA Investment",
+        "existing shareholders",
+        "Supernova Invest",
+        "Blast",
+        "Defense Innovation Fund (FID)",
+        "STMicroelectronics",
+        "Innovacom",
+        "ALIAD",
+        "Quantonation"
+      ],
+      "source": "tech.eu",
+      "confiance": "high",
+      "lien": "https://funding.tech.eu/deals/9A4A25C0-5FC0-4768-8C35-AF50CF7E62F8",
+      "vue_le": "2026-12-08",
+      "presse": []
+    },
+    {
+      "id": "72875A94-842B-4AEA-BD74-D78F95F3F7CD",
+      "date": "2026-12-08",
+      "entreprise": "InnoMedica",
+      "pays": "Switzerland",
+      "ville": "Zug",
+      "secteurs": [
+        "Healthtech"
+      ],
+      "montant_eur": 5054969,
+      "stade": "Other",
+      "investisseurs": [
+        "company shareholders"
+      ],
+      "source": "startupticker.ch",
+      "confiance": "high",
+      "lien": "https://funding.tech.eu/deals/72875A94-842B-4AEA-BD74-D78F95F3F7CD",
+      "vue_le": "2026-12-08",
+      "presse": []
+    },
+    {
+      "id": "F37678E3-094A-412C-9B79-08251BC89920",
+      "date": "2026-12-08",
+      "entreprise": "Dotfile",
+      "pays": "France",
+      "ville": "Paris",
+      "secteurs": [
+        "Software"
+      ],
+      "montant_eur": 11063987,
+      "stade": "Series A",
+      "investisseurs": [
+        "Companyon Ventures",
+        "Seaya Ventures",
+        "Hexa",
+        "Proofpoint Capital",
+        "Serena"
+      ],
+      "source": "maddyness.com",
+      "confiance": "high",
+      "lien": "https://funding.tech.eu/deals/F37678E3-094A-412C-9B79-08251BC89920",
+      "vue_le": "2026-12-08",
+      "presse": [
+        {
+          "source": "Maddyness",
+          "titre": "Dotfile lève 12 millions de dollars pour automatiser la conformité grâce à l’IA",
+          "lien": "https://www.maddyness.com/2026/12/08/dotfile-leve-12-millions-de-dollars-pour-automatiser-la-conformite-grace-a-lia/"
+        },
+        {
+          "source": "FrenchWeb",
+          "titre": "DOTFILE lève 10,2 millions d’euros pour accélérer aux États-Unis",
+          "lien": "https://www.frenchweb.fr/dotfile-leve-10-2-millions-d-euros-pour-accelerer-aux-etats-unis/900000101?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
+        }
+      ]
+    },
     {
       "id": "6C781F49-5F8C-48E2-8A27-72FBF9A546D2",
       "date": "2026-12-04",
@@ -2859,17 +3000,36 @@
       "lien": "https://www.maddyness.com/2026/10/27/deux-francais-passes-par-y-combinator-levent-32-millions-de-dollars-pour-leur-moteur-de-recherche-medical-dope-a-lia/",
       "montant_texte": "32 millions de dollars",
       "montant_eur_estime": 28480000
-    },
-    {
-      "date": "2026-10-23",
-      "titre": "Milan’s Phononic Vibes secures €25 million to expand noise control tech used by Deutsche Bahn and Mercedes-Benz",
-      "source": "EU-Startups",
-      "lien": "https://www.eu-startups.com/2026/10/milans-phononic-vibes-secures-e25-million-to-expand-noise-control-tech-already-in-service-with-deutsche-bahn-and-in-mercedes-benz/",
-      "montant_texte": "€25 million",
-      "montant_eur_estime": 25000000
     }
   ],
   "articles": [
+    {
+      "source": "Maddyness",
+      "titre": "Dotfile lève 12 millions de dollars pour automatiser la conformité grâce à l’IA",
+      "lien": "https://www.maddyness.com/2026/12/08/dotfile-leve-12-millions-de-dollars-pour-automatiser-la-conformite-grace-a-lia/",
+      "date": "2026-12-08",
+      "montant_texte": "12 millions de dollars",
+      "montant_eur_estime": 10680000,
+      "pays_ok": true
+    },
+    {
+      "source": "FrenchWeb",
+      "titre": "DOTFILE lève 10,2 millions d’euros pour accélérer aux États-Unis",
+      "lien": "https://www.frenchweb.fr/dotfile-leve-10-2-millions-d-euros-pour-accelerer-aux-etats-unis/900000101?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+      "date": "2026-12-08",
+      "montant_texte": "10,2 millions d’euros",
+      "montant_eur_estime": 10200000,
+      "pays_ok": false
+    },
+    {
+      "source": "Sifted",
+      "titre": "AI safety startup White Circle raises $60m at $500m valuation",
+      "lien": "https://sifted.eu/articles/ai-safety-startup-white-circle-raises-60m-at-500m-valuation/",
+      "date": "2026-12-08",
+      "montant_texte": "$60m",
+      "montant_eur_estime": 53400000,
+      "pays_ok": false
+    },
     {
       "source": "Sifted",
       "titre": "Defence startup Arondite raises $30m led by HV after securing UK military contracts",
@@ -4290,42 +4450,6 @@
       "date": "2026-10-26",
       "montant_texte": "$70m",
       "montant_eur_estime": 62300000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Portuguese EdTech Intuitivo raises €1.35 million to ease teachers’ workload and expand into Brazil",
-      "lien": "https://www.eu-startups.com/2026/10/portuguese-edtech-intuitivo-raises-e1-35-million-to-ease-teachers-workload-and-expand-into-brazil/",
-      "date": "2026-10-23",
-      "montant_texte": "€1.35 million",
-      "montant_eur_estime": 1350000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Milan’s Phononic Vibes secures €25 million to expand noise control tech used by Deutsche Bahn and Mercedes-Benz",
-      "lien": "https://www.eu-startups.com/2026/10/milans-phononic-vibes-secures-e25-million-to-expand-noise-control-tech-already-in-service-with-deutsche-bahn-and-in-mercedes-benz/",
-      "date": "2026-10-23",
-      "montant_texte": "€25 million",
-      "montant_eur_estime": 25000000,
-      "pays_ok": true
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "London’s Cognitive Credit lands €35.73 million to scale its AI and data platform for credit markets",
-      "lien": "https://www.eu-startups.com/2026/10/londons-cognitive-credit-lands-e35-73-million-to-scale-its-ai-and-data-platform-for-credit-markets/",
-      "date": "2026-10-23",
-      "montant_texte": "€35.73 million",
-      "montant_eur_estime": 35730000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Berlin’s Cygrid exits stealth with €2.66 million to stop AI agents from accessing confidential company data",
-      "lien": "https://www.eu-startups.com/2026/10/berlins-cygrid-exits-stealth-with-e2-66-million-to-stop-ai-agents-from-accessing-confidential-company-data/",
-      "date": "2026-10-23",
-      "montant_texte": "€2.66 million",
-      "montant_eur_estime": 2660000,
       "pays_ok": false
     }
   ]
