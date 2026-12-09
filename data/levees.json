@@ -1,5 +1,5 @@
 {
-  "mis_a_jour": "2026-12-08T19:48:45+00:00",
+  "mis_a_jour": "2026-12-09T21:45:49+00:00",
   "attribution": "Données : Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu",
   "sources": [
     {
@@ -11,13 +11,13 @@
       "nom": "FrenchWeb",
       "etat": "ok",
       "articles_lus": 30,
-      "articles_levees": 2
+      "articles_levees": 4
     },
     {
       "nom": "Maddyness",
       "etat": "ok",
       "articles_lus": 10,
-      "articles_levees": 1
+      "articles_levees": 2
     },
     {
       "nom": "EU-Startups",
@@ -2834,6 +2834,30 @@
   ],
   "presse_seule": [
     {
+      "date": "2026-12-09",
+      "titre": "TRAME LABS lève 3,4 millions d’euros pour que les directions financières puissent vérifier les chiffres de leurs outils IA",
+      "source": "FrenchWeb",
+      "lien": "https://www.frenchweb.fr/trame-labs-leve-3-4-millions-d-euros-pour-que-les-directions-financieres-puissent-verifier-les-chiffres-de-leurs-outils-ia/900000106?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+      "montant_texte": "3,4 millions d’euros",
+      "montant_eur_estime": 3400000
+    },
+    {
+      "date": "2026-12-09",
+      "titre": "D’EXPLISEAT à BONNA SABLA, le pari de Benjamin Saada sur le carbone recyclé",
+      "source": "FrenchWeb",
+      "lien": "https://www.frenchweb.fr/d-expliseat-a-bonna-sabla-le-pari-de-benjamin-saada-sur-le-carbone-recycle/900000104?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+      "montant_texte": null,
+      "montant_eur_estime": null
+    },
+    {
+      "date": "2026-12-09",
+      "titre": "Deux anciennes de Qonto et de SumUp lèvent 4 millions de dollars pour simplifier le quotidien des directions financières",
+      "source": "Maddyness",
+      "lien": "https://www.maddyness.com/2026/12/09/deux-anciennes-de-qonto-et-de-sumup-levent-4-millions-de-dollars-pour-trame-labs/",
+      "montant_texte": "4 millions de dollars",
+      "montant_eur_estime": 3560000
+    },
+    {
       "date": "2026-12-04",
       "titre": "Avec Genesis AI, la French Tech lève près de 700 millions d’euros en novembre",
       "source": "Maddyness",
@@ -3003,6 +3027,33 @@
     }
   ],
   "articles": [
+    {
+      "source": "FrenchWeb",
+      "titre": "TRAME LABS lève 3,4 millions d’euros pour que les directions financières puissent vérifier les chiffres de leurs outils IA",
+      "lien": "https://www.frenchweb.fr/trame-labs-leve-3-4-millions-d-euros-pour-que-les-directions-financieres-puissent-verifier-les-chiffres-de-leurs-outils-ia/900000106?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+      "date": "2026-12-09",
+      "montant_texte": "3,4 millions d’euros",
+      "montant_eur_estime": 3400000,
+      "pays_ok": true
+    },
+    {
+      "source": "FrenchWeb",
+      "titre": "D’EXPLISEAT à BONNA SABLA, le pari de Benjamin Saada sur le carbone recyclé",
+      "lien": "https://www.frenchweb.fr/d-expliseat-a-bonna-sabla-le-pari-de-benjamin-saada-sur-le-carbone-recycle/900000104?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+      "date": "2026-12-09",
+      "montant_texte": null,
+      "montant_eur_estime": null,
+      "pays_ok": true
+    },
+    {
+      "source": "Maddyness",
+      "titre": "Deux anciennes de Qonto et de SumUp lèvent 4 millions de dollars pour simplifier le quotidien des directions financières",
+      "lien": "https://www.maddyness.com/2026/12/09/deux-anciennes-de-qonto-et-de-sumup-levent-4-millions-de-dollars-pour-trame-labs/",
+      "date": "2026-12-09",
+      "montant_texte": "4 millions de dollars",
+      "montant_eur_estime": 3560000,
+      "pays_ok": true
+    },
     {
       "source": "Maddyness",
       "titre": "Dotfile lève 12 millions de dollars pour automatiser la conformité grâce à l’IA",
