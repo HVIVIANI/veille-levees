@@ -1,23 +1,23 @@
 {
-  "mis_a_jour": "2026-12-11T00:44:29+00:00",
+  "mis_a_jour": "2026-12-11T23:56:50+00:00",
   "attribution": "Données : Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu",
   "sources": [
     {
       "nom": "Tech.eu",
       "etat": "ok",
-      "levees": 42
+      "levees": 44
     },
     {
       "nom": "FrenchWeb",
       "etat": "ok",
       "articles_lus": 30,
-      "articles_levees": 3
+      "articles_levees": 4
     },
     {
       "nom": "Maddyness",
       "etat": "ok",
       "articles_lus": 10,
-      "articles_levees": 2
+      "articles_levees": 1
     },
     {
       "nom": "EU-Startups",
@@ -28,7 +28,7 @@
       "nom": "Sifted",
       "etat": "ok",
       "articles_lus": 24,
-      "articles_levees": 4
+      "articles_levees": 3
     }
   ],
   "levees": [
@@ -56,6 +56,33 @@
       "presse": []
     },
     {
+      "id": "7A426B94-2267-4632-AE9C-5016A7F4182A",
+      "date": "2026-12-10",
+      "entreprise": "Lemlist",
+      "pays": "France",
+      "ville": "Paris",
+      "secteurs": [
+        "Marketing",
+        "Software"
+      ],
+      "montant_eur": 82911101,
+      "stade": "Other",
+      "investisseurs": [
+        "Noteus Partners"
+      ],
+      "source": "eu-startups.com",
+      "confiance": "high",
+      "lien": "https://funding.tech.eu/deals/7A426B94-2267-4632-AE9C-5016A7F4182A",
+      "vue_le": "2026-12-11",
+      "presse": [
+        {
+          "source": "Maddyness",
+          "titre": "Lemlist, sans levée de fonds, atteint une valorisation de 270 millions de dollars",
+          "lien": "https://www.maddyness.com/2026/12/10/lemlist-sans-levee-de-fonds-atteint-une-valorisation-de-270-millions-de-dollars/"
+        }
+      ]
+    },
+    {
       "id": "15EB9BD0-D824-43EF-B429-61F2DAAF12A7",
       "date": "2026-12-10",
       "entreprise": "Gojiberry AI -",
@@ -64,7 +91,7 @@
       "secteurs": [
         "AI"
       ],
-      "montant_eur": 3676471,
+      "montant_eur": 3684938,
       "stade": "Seed",
       "investisseurs": [
         "Blast.club",
@@ -85,7 +112,7 @@
       "secteurs": [
         "Robotics"
       ],
-      "montant_eur": 137867647,
+      "montant_eur": 138185168,
       "stade": "Series C",
       "investisseurs": [
         "Valor Equity Partners",
@@ -145,6 +172,43 @@
       "lien": "https://funding.tech.eu/deals/B739CBE7-03AA-40E2-88B1-E14F9DAFFBD9",
       "vue_le": "2026-12-10",
       "presse": []
+    },
+    {
+      "id": "9B295FDF-063B-4D61-AC32-12B887EE45AE",
+      "date": "2026-12-09",
+      "entreprise": "Blynt",
+      "pays": "France",
+      "ville": "Paris",
+      "secteurs": [
+        "AI"
+      ],
+      "montant_eur": 5514706,
+      "stade": "Pre-Seed",
+      "investisseurs": [
+        "STATION F",
+        "Cédric O",
+        "OPRTRS Club",
+        "Daphni",
+        "Irregular Expressions",
+        "Drysdale Ventures",
+        "Kima Ventures",
+        "Charles Gorintin",
+        "Ovni Capital",
+        "Arthur Mensch",
+        "Romain Niccoli",
+        "Heartcore Capital"
+      ],
+      "source": "eu-startups.com",
+      "confiance": "high",
+      "lien": "https://funding.tech.eu/deals/9B295FDF-063B-4D61-AC32-12B887EE45AE",
+      "vue_le": "2026-12-11",
+      "presse": [
+        {
+          "source": "FrenchWeb",
+          "titre": "BLYNT lève 5,6 millions d’euros pour apprendre aux agents vocaux le langage des métiers",
+          "lien": "https://www.frenchweb.fr/blynt-leve-5-6-millions-d-euros-pour-apprendre-aux-agents-vocaux-le-langage-des-metiers/900000114?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
+        }
+      ]
     },
     {
       "id": "B3E1906B-244E-4EE5-A1F2-28AD59309644",
@@ -2970,14 +3034,6 @@
       "montant_eur_estime": 3560000
     },
     {
-      "date": "2026-12-10",
-      "titre": "Lemlist, sans levée de fonds, atteint une valorisation de 270 millions de dollars",
-      "source": "Maddyness",
-      "lien": "https://www.maddyness.com/2026/12/10/lemlist-sans-levee-de-fonds-atteint-une-valorisation-de-270-millions-de-dollars/",
-      "montant_texte": "270 millions de dollars",
-      "montant_eur_estime": 240300000
-    },
-    {
       "date": "2026-12-09",
       "titre": "D’EXPLISEAT à BONNA SABLA, le pari de Benjamin Saada sur le carbone recyclé",
       "source": "FrenchWeb",
@@ -3163,6 +3219,15 @@
     }
   ],
   "articles": [
+    {
+      "source": "FrenchWeb",
+      "titre": "BLYNT lève 5,6 millions d’euros pour apprendre aux agents vocaux le langage des métiers",
+      "lien": "https://www.frenchweb.fr/blynt-leve-5-6-millions-d-euros-pour-apprendre-aux-agents-vocaux-le-langage-des-metiers/900000114?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+      "date": "2026-12-11",
+      "montant_texte": "5,6 millions d’euros",
+      "montant_eur_estime": 5600000,
+      "pays_ok": true
+    },
     {
       "source": "Sifted",
       "titre": "Revolut-backer Bullhound Capital closes €320m for new fund – here’s what it’s after",
