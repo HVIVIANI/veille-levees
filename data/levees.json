@@ -1,5 +1,5 @@
 {
-  "mis_a_jour": "2026-12-11T23:56:50+00:00",
+  "mis_a_jour": "2026-12-12T00:50:46+00:00",
   "attribution": "Données : Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu",
   "sources": [
     {
@@ -3200,22 +3200,6 @@
       "lien": "https://www.eu-startups.com/2026/10/auriga-partners-reaches-e80-million-interim-close-for-second-fund-dedicated-to-cybersecurity/",
       "montant_texte": "€80 million",
       "montant_eur_estime": 80000000
-    },
-    {
-      "date": "2026-10-27",
-      "titre": "French VC Aquiti closes €60 million fund for founders outside of traditional venture hubs",
-      "source": "EU-Startups",
-      "lien": "https://www.eu-startups.com/2026/10/french-vc-aquiti-just-closed-their-e60-million-fund-for-founders-outside-of-traditional-venture-hubs/",
-      "montant_texte": "€60 million",
-      "montant_eur_estime": 60000000
-    },
-    {
-      "date": "2026-10-27",
-      "titre": "Deux Français passés par Y Combinator lèvent 32 millions de dollars pour leur moteur de recherche médical dopé à l’IA",
-      "source": "Maddyness",
-      "lien": "https://www.maddyness.com/2026/10/27/deux-francais-passes-par-y-combinator-levent-32-millions-de-dollars-pour-leur-moteur-de-recherche-medical-dope-a-lia/",
-      "montant_texte": "32 millions de dollars",
-      "montant_eur_estime": 28480000
     }
   ],
   "articles": [
@@ -4603,69 +4587,6 @@
       "date": "2026-10-28",
       "montant_texte": "€3 million",
       "montant_eur_estime": 3000000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "London’s Querio launches with €4.48 million to help companies tackle conflicting answers across AI tools",
-      "lien": "https://www.eu-startups.com/2026/10/londons-querio-launches-with-e4-48-million-to-help-companies-and-their-data-teams-tackle-conflicting-answers-across-ai-tools/",
-      "date": "2026-10-27",
-      "montant_texte": "€4.48 million",
-      "montant_eur_estime": 4480000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Impress bags €40 million EIB financing to expand its digital orthodontics network across Europe",
-      "lien": "https://www.eu-startups.com/2026/10/impress-bags-e40-million-eib-financing-to-expand-its-digital-orthodontics-network-across-europe/",
-      "date": "2026-10-27",
-      "montant_texte": "€40 million",
-      "montant_eur_estime": 40000000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "French VC Aquiti closes €60 million fund for founders outside of traditional venture hubs",
-      "lien": "https://www.eu-startups.com/2026/10/french-vc-aquiti-just-closed-their-e60-million-fund-for-founders-outside-of-traditional-venture-hubs/",
-      "date": "2026-10-27",
-      "montant_texte": "€60 million",
-      "montant_eur_estime": 60000000,
-      "pays_ok": true
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Finnish DefenceTech Arctic RAVN secures €2.5 million in loan commitments before its first product launch",
-      "lien": "https://www.eu-startups.com/2026/10/finnish-defencetech-arctic-ravn-secures-e2-5-million-in-loan-commitments-before-its-first-product-launch/",
-      "date": "2026-10-27",
-      "montant_texte": "€2.5 million",
-      "montant_eur_estime": 2500000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "EXCLUSIVE: Copenhagen-based PropTech Cortas lands €1.47 million in a pre-Seed round led by PSV Tech",
-      "lien": "https://www.eu-startups.com/2026/10/exclusive-copenhagen-based-proptech-cortas-lands-e1-47-million-in-a-pre-seed-round-led-by-psv-tech/",
-      "date": "2026-10-27",
-      "montant_texte": "€1.47 million",
-      "montant_eur_estime": 1470000,
-      "pays_ok": false
-    },
-    {
-      "source": "Maddyness",
-      "titre": "Deux Français passés par Y Combinator lèvent 32 millions de dollars pour leur moteur de recherche médical dopé à l’IA",
-      "lien": "https://www.maddyness.com/2026/10/27/deux-francais-passes-par-y-combinator-levent-32-millions-de-dollars-pour-leur-moteur-de-recherche-medical-dope-a-lia/",
-      "date": "2026-10-27",
-      "montant_texte": "32 millions de dollars",
-      "montant_eur_estime": 28480000,
-      "pays_ok": true
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "British SME lender Lovey secures up to €298 million to support UK companies",
-      "lien": "https://www.eu-startups.com/2026/10/british-sme-lender-lovey-secures-up-to-e298-million-to-support-uk-companies/",
-      "date": "2026-10-27",
-      "montant_texte": "€298 million",
-      "montant_eur_estime": 298000000,
       "pays_ok": false
     }
   ]
