@@ -1,11 +1,11 @@
 {
-  "mis_a_jour": "2026-12-12T23:23:52+00:00",
+  "mis_a_jour": "2026-12-13T22:19:14+00:00",
   "attribution": "Données : Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu",
   "sources": [
     {
       "nom": "Tech.eu",
       "etat": "ok",
-      "levees": 44
+      "levees": 40
     },
     {
       "nom": "FrenchWeb",
@@ -4543,51 +4543,6 @@
       "montant_texte": "€80 million",
       "montant_eur_estime": 80000000,
       "pays_ok": true
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "“My grandfather fell and remained on the floor for an entire day” – Magic Vision raises €600k for monitoring tech",
-      "lien": "https://www.eu-startups.com/2026/10/my-grandfather-fell-and-remained-on-the-floor-for-an-entire-day-magic-vision-raises-e600k-for-monitoring-tech/",
-      "date": "2026-10-28",
-      "montant_texte": "€600k",
-      "montant_eur_estime": 600000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Poland’s Autofixer raises €3 million in venture debt to scale its online car parts platform",
-      "lien": "https://www.eu-startups.com/2026/10/polands-autofixer-raises-e3-million-in-venture-debt-to-scale-its-online-car-parts-platform/",
-      "date": "2026-10-28",
-      "montant_texte": "€3 million",
-      "montant_eur_estime": 3000000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "London’s AP Ventures closes €269.62 million third fund to back early-stage industrial and energy tech startups",
-      "lien": "https://www.eu-startups.com/2026/10/londons-ap-ventures-closes-e269-million-third-fund-to-back-early-stage-industrial-and-energy-tech-startups/",
-      "date": "2026-10-28",
-      "montant_texte": "€269.62 million",
-      "montant_eur_estime": 269620000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Danish BioTech Samplix secures €25 million in first close of financing round to scale antibody discovery",
-      "lien": "https://www.eu-startups.com/2026/10/danish-biotech-samplix-secures-e25-million-in-first-close-of-financing-round-to-scale-antibody-discovery/",
-      "date": "2026-10-28",
-      "montant_texte": "€25 million",
-      "montant_eur_estime": 25000000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Barcelona’s Artiso raises over €3 million to scale its AI operating system for fashion teams",
-      "lien": "https://www.eu-startups.com/2026/10/barcelonas-artiso-raises-over-e3-million-to-scale-its-ai-operating-system-for-fashion-teams/",
-      "date": "2026-10-28",
-      "montant_texte": "€3 million",
-      "montant_eur_estime": 3000000,
-      "pays_ok": false
     }
   ]
 }
