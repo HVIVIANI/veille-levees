@@ -1,5 +1,5 @@
 {
-  "mis_a_jour": "2026-12-15T02:48:13+00:00",
+  "mis_a_jour": "2026-12-15T04:05:43+00:00",
   "attribution": "Données : Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu",
   "sources": [
     {
@@ -21,8 +21,9 @@
     },
     {
       "nom": "EU-Startups",
-      "etat": "erreur",
-      "detail": "HTTPError: HTTP Error 403: Forbidden"
+      "etat": "ok",
+      "articles_lus": 10,
+      "articles_levees": 7
     },
     {
       "nom": "Sifted",
@@ -3190,6 +3191,24 @@
   ],
   "articles": [
     {
+      "source": "EU-Startups",
+      "titre": "planqc-led team wins nearly €16.77 million UK govt contract to push fault-tolerant quantum computing",
+      "lien": "https://www.eu-startups.com/2026/12/planqc-led-consortium-selected-for-nearly-e16-77-million-uk-govt-contract-to-advance-fault-tolerant-quantum-computing/",
+      "date": "2026-12-14",
+      "montant_texte": "€16.77 million",
+      "montant_eur_estime": 16770000,
+      "pays_ok": false
+    },
+    {
+      "source": "EU-Startups",
+      "titre": "Munich’s Breathment raises €1.2 million in Seed funding for AI-powered lung rehabilitation at home",
+      "lien": "https://www.eu-startups.com/2026/12/munichs-breathment-raises-e1-2-million-in-seed-funding-for-ai-powered-lung-rehabilitation-at-home/",
+      "date": "2026-12-14",
+      "montant_texte": "€1.2 million",
+      "montant_eur_estime": 1200000,
+      "pays_ok": false
+    },
+    {
       "source": "Sifted",
       "titre": "Monzo raises $500m at $9.4bn valuation",
       "lien": "https://sifted.eu/articles/monzo-funding-round-500/",
@@ -3208,6 +3227,42 @@
       "pays_ok": false
     },
     {
+      "source": "EU-Startups",
+      "titre": "Cork-based PulpoSemi raises €9.74 million to reduce power losses in delivering electricity to AI processors",
+      "lien": "https://www.eu-startups.com/2026/12/cork-based-pulposemi-raises-e9-74-million-to-reduce-power-losses-in-delivering-electricity-to-ai-processors/",
+      "date": "2026-12-14",
+      "montant_texte": "€9.74 million",
+      "montant_eur_estime": 9740000,
+      "pays_ok": false
+    },
+    {
+      "source": "EU-Startups",
+      "titre": "British digital bank Monzo hits €8.6 billion valuation with fresh €453 million funding round",
+      "lien": "https://www.eu-startups.com/2026/12/british-digital-bank-monzo-hits-e8-6-billion-valuation-with-fresh-e453-million-funding-round/",
+      "date": "2026-12-14",
+      "montant_texte": "€8.6 billion",
+      "montant_eur_estime": 8600000000,
+      "pays_ok": false
+    },
+    {
+      "source": "EU-Startups",
+      "titre": "Amsterdam’s CarbonX secures €1 million to build independent supply chains for battery anode materials",
+      "lien": "https://www.eu-startups.com/2026/12/amsterdams-carbonx-secures-e1-million-to-build-independent-supply-chains-for-battery-anode-materials/",
+      "date": "2026-12-14",
+      "montant_texte": "€1 million",
+      "montant_eur_estime": 1000000,
+      "pays_ok": false
+    },
+    {
+      "source": "EU-Startups",
+      "titre": "Europe’s €300 billion infrastructure boom: What does it mean for startups and investors?",
+      "lien": "https://www.eu-startups.com/2026/12/europes-e300-billion-infrastructure-boom-what-does-it-mean-for-startups-and-investors/",
+      "date": "2026-12-11",
+      "montant_texte": "€300 billion",
+      "montant_eur_estime": 300000000000,
+      "pays_ok": false
+    },
+    {
       "source": "FrenchWeb",
       "titre": "BLYNT lève 5,6 millions d’euros pour apprendre aux agents vocaux le langage des métiers",
       "lien": "https://www.frenchweb.fr/blynt-leve-5-6-millions-d-euros-pour-apprendre-aux-agents-vocaux-le-langage-des-metiers/900000114?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
@@ -3215,6 +3270,15 @@
       "montant_texte": "5,6 millions d’euros",
       "montant_eur_estime": 5600000,
       "pays_ok": true
+    },
+    {
+      "source": "EU-Startups",
+      "titre": "Amsterdam’s noew raises €400k pre-Seed to turn wearable data into personalised supplement advice",
+      "lien": "https://www.eu-startups.com/2026/12/amsterdams-noew-raises-e400k-pre-seed-to-turn-wearable-data-into-personalised-supplement-advice/",
+      "date": "2026-12-11",
+      "montant_texte": "€400k",
+      "montant_eur_estime": 400000,
+      "pays_ok": false
     },
     {
       "source": "Sifted",
