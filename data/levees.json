@@ -1,17 +1,17 @@
 {
-  "mis_a_jour": "2026-12-16T03:14:14+00:00",
+  "mis_a_jour": "2026-12-16T17:37:07+00:00",
   "attribution": "Données : Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu",
   "sources": [
     {
       "nom": "Tech.eu",
       "etat": "ok",
-      "levees": 43
+      "levees": 46
     },
     {
       "nom": "FrenchWeb",
       "etat": "ok",
       "articles_lus": 30,
-      "articles_levees": 4
+      "articles_levees": 3
     },
     {
       "nom": "Maddyness",
@@ -28,10 +28,62 @@
       "nom": "Sifted",
       "etat": "ok",
       "articles_lus": 24,
-      "articles_levees": 3
+      "articles_levees": 4
     }
   ],
   "levees": [
+    {
+      "id": "214995CE-D3C2-4A2C-A839-6C20DF2D1D93",
+      "date": "2026-12-16",
+      "entreprise": "Apersys",
+      "pays": "Switzerland",
+      "ville": "Zurich",
+      "secteurs": [
+        "Healthtech"
+      ],
+      "montant_eur": 7505897,
+      "stade": "Other",
+      "investisseurs": [
+        "new shareholders",
+        "existing shareholders"
+      ],
+      "source": "startupticker.ch",
+      "confiance": "high",
+      "lien": "https://funding.tech.eu/deals/214995CE-D3C2-4A2C-A839-6C20DF2D1D93",
+      "vue_le": "2026-12-16",
+      "presse": []
+    },
+    {
+      "id": "F66ABA95-CAFA-4DCE-86E2-4F2DC7BB7CEE",
+      "date": "2026-12-15",
+      "entreprise": "Mistral AI",
+      "pays": "France",
+      "ville": "Paris",
+      "secteurs": [
+        "AI"
+      ],
+      "montant_eur": 229000000,
+      "stade": "Debt",
+      "investisseurs": [
+        "BNP Paribas",
+        "Crédit Agricole CIB",
+        "HSBC",
+        "Bpifrance",
+        "La Banque Postale",
+        "Natixis CIB"
+      ],
+      "source": "maddyness.com",
+      "confiance": "high",
+      "lien": "https://funding.tech.eu/deals/F66ABA95-CAFA-4DCE-86E2-4F2DC7BB7CEE",
+      "vue_le": "2026-12-16",
+      "presse": [
+        {
+          "source": "Maddyness",
+          "titre": "Mistral lève 229 millions d'euros en dette avec Bpifrance en garantie",
+          "lien": "https://www.maddyness.com/2026/12/15/mistral-leve-229-millions-deuros-en-dette-avec-bpifrance-en-garantie/"
+        }
+      ]
+    },
     {
       "id": "6347067D-AFC7-4AE3-9529-0967A625E8B6",
       "date": "2026-12-15",
@@ -50,6 +102,30 @@
       "source": "tech.eu",
       "confiance": "high",
       "lien": "https://funding.tech.eu/deals/6347067D-AFC7-4AE3-9529-0967A625E8B6",
+      "vue_le": "2026-12-16",
+      "presse": []
+    },
+    {
+      "id": "820ED3CB-A020-4246-8E39-D6AAF79C977D",
+      "date": "2026-12-15",
+      "entreprise": "Grip Robotics",
+      "pays": "Switzerland",
+      "ville": "Zurich",
+      "secteurs": [
+        "Robotics"
+      ],
+      "montant_eur": 2795118,
+      "stade": "Pre-Seed",
+      "investisseurs": [
+        "REALR",
+        "Movens Capital",
+        "Vastpoint",
+        "Y Combinator",
+        "VitaminºC"
+      ],
+      "source": "startupticker.ch",
+      "confiance": "high",
+      "lien": "https://funding.tech.eu/deals/820ED3CB-A020-4246-8E39-D6AAF79C977D",
       "vue_le": "2026-12-16",
       "presse": []
     },
@@ -3086,14 +3162,6 @@
   ],
   "presse_seule": [
     {
-      "date": "2026-12-15",
-      "titre": "Mistral lève 229 millions d'euros en dette avec Bpifrance en garantie",
-      "source": "Maddyness",
-      "lien": "https://www.maddyness.com/2026/12/15/mistral-leve-229-millions-deuros-en-dette-avec-bpifrance-en-garantie/",
-      "montant_texte": "229 millions d'euros",
-      "montant_eur_estime": 229000000
-    },
-    {
       "date": "2026-12-10",
       "titre": "Passée par Y Combinator, soutenue par Blast et Kima Ventures, Gojiberry lève 4 millions de dollars",
       "source": "Maddyness",
@@ -3263,6 +3331,24 @@
     }
   ],
   "articles": [
+    {
+      "source": "Sifted",
+      "titre": "SpaceX alum raises $10m pre-seed to launch low-cost missions to Mars",
+      "lien": "https://sifted.eu/articles/lore-space-spacex-alum-pre-seed-round/",
+      "date": "2026-12-16",
+      "montant_texte": "$10m",
+      "montant_eur_estime": 8900000,
+      "pays_ok": false
+    },
+    {
+      "source": "Sifted",
+      "titre": "Credit card fintech Yonder raises £38m in fresh funding round as it eyes international expansion",
+      "lien": "https://sifted.eu/articles/credit-card-fintech-yonder-raises-38m-in-fresh-funding-round-as-it-eyes-international-expansion/",
+      "date": "2026-12-16",
+      "montant_texte": "£38m",
+      "montant_eur_estime": 43700000,
+      "pays_ok": false
+    },
     {
       "source": "Maddyness",
       "titre": "Mistral lève 229 millions d'euros en dette avec Bpifrance en garantie",
