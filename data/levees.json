@@ -1,11 +1,11 @@
 {
-  "mis_a_jour": "2026-12-15T04:05:43+00:00",
+  "mis_a_jour": "2026-12-16T02:40:26+00:00",
   "attribution": "Données : Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu",
   "sources": [
     {
       "nom": "Tech.eu",
       "etat": "ok",
-      "levees": 40
+      "levees": 43
     },
     {
       "nom": "FrenchWeb",
@@ -17,22 +17,87 @@
       "nom": "Maddyness",
       "etat": "ok",
       "articles_lus": 10,
-      "articles_levees": 1
+      "articles_levees": 2
     },
     {
       "nom": "EU-Startups",
-      "etat": "ok",
-      "articles_lus": 10,
-      "articles_levees": 7
+      "etat": "erreur",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "nom": "Sifted",
       "etat": "ok",
       "articles_lus": 24,
-      "articles_levees": 4
+      "articles_levees": 3
     }
   ],
   "levees": [
+    {
+      "id": "6347067D-AFC7-4AE3-9529-0967A625E8B6",
+      "date": "2026-12-15",
+      "entreprise": "Mentiora",
+      "pays": "Switzerland",
+      "ville": "Zurich",
+      "secteurs": [
+        "AI"
+      ],
+      "montant_eur": 12000000,
+      "stade": "Seed",
+      "investisseurs": [
+        "Holland & Barrett",
+        "OneTarget"
+      ],
+      "source": "tech.eu",
+      "confiance": "high",
+      "lien": "https://funding.tech.eu/deals/6347067D-AFC7-4AE3-9529-0967A625E8B6",
+      "vue_le": "2026-12-16",
+      "presse": []
+    },
+    {
+      "id": "6C30DCE7-10E7-40B7-85A8-857445A50903",
+      "date": "2026-12-15",
+      "entreprise": "Eldico Scientific",
+      "pays": "Switzerland",
+      "ville": "Villigen",
+      "secteurs": [
+        "Hardware"
+      ],
+      "montant_eur": 4827808,
+      "stade": "Other",
+      "investisseurs": [],
+      "source": "startupticker.ch",
+      "confiance": "high",
+      "lien": "https://funding.tech.eu/deals/6C30DCE7-10E7-40B7-85A8-857445A50903",
+      "vue_le": "2026-12-16",
+      "presse": []
+    },
+    {
+      "id": "7E07159D-C56B-4F40-8831-E7FE31BFAE3D",
+      "date": "2026-12-15",
+      "entreprise": "Calcore",
+      "pays": "France",
+      "ville": "Paris",
+      "secteurs": [
+        "Energy"
+      ],
+      "montant_eur": 31000000,
+      "stade": "Seed",
+      "investisseurs": [
+        "Serena",
+        "Impala"
+      ],
+      "source": "tech.eu",
+      "confiance": "high",
+      "lien": "https://funding.tech.eu/deals/7E07159D-C56B-4F40-8831-E7FE31BFAE3D",
+      "vue_le": "2026-12-16",
+      "presse": [
+        {
+          "source": "Maddyness",
+          "titre": "Calcore lève 31 millions d’euros pour mettre des data centers en service en deux ans",
+          "lien": "https://www.maddyness.com/2026/12/15/calcore-leve-31-millions-deuros-pour-mettre-des-data-centers-en-service-en-deux-ans/"
+        }
+      ]
+    },
     {
       "id": "E0032D21-844C-45C9-B87C-07465DB148F6",
       "date": "2026-12-10",
@@ -3021,6 +3086,14 @@
   ],
   "presse_seule": [
     {
+      "date": "2026-12-15",
+      "titre": "Mistral lève 229 millions d'euros en dette avec Bpifrance en garantie",
+      "source": "Maddyness",
+      "lien": "https://www.maddyness.com/2026/12/15/mistral-leve-229-millions-deuros-en-dette-avec-bpifrance-en-garantie/",
+      "montant_texte": "229 millions d'euros",
+      "montant_eur_estime": 229000000
+    },
+    {
       "date": "2026-12-10",
       "titre": "Passée par Y Combinator, soutenue par Blast et Kima Ventures, Gojiberry lève 4 millions de dollars",
       "source": "Maddyness",
@@ -3190,6 +3263,24 @@
     }
   ],
   "articles": [
+    {
+      "source": "Maddyness",
+      "titre": "Mistral lève 229 millions d'euros en dette avec Bpifrance en garantie",
+      "lien": "https://www.maddyness.com/2026/12/15/mistral-leve-229-millions-deuros-en-dette-avec-bpifrance-en-garantie/",
+      "date": "2026-12-15",
+      "montant_texte": "229 millions d'euros",
+      "montant_eur_estime": 229000000,
+      "pays_ok": true
+    },
+    {
+      "source": "Maddyness",
+      "titre": "Calcore lève 31 millions d’euros pour mettre des data centers en service en deux ans",
+      "lien": "https://www.maddyness.com/2026/12/15/calcore-leve-31-millions-deuros-pour-mettre-des-data-centers-en-service-en-deux-ans/",
+      "date": "2026-12-15",
+      "montant_texte": "31 millions d’euros",
+      "montant_eur_estime": 31000000,
+      "pays_ok": true
+    },
     {
       "source": "EU-Startups",
       "titre": "planqc-led team wins nearly €16.77 million UK govt contract to push fault-tolerant quantum computing",
