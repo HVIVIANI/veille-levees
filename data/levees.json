@@ -1,5 +1,5 @@
 {
-  "mis_a_jour": "2026-12-16T18:25:46+00:00",
+  "mis_a_jour": "2026-12-17T13:49:14+00:00",
   "attribution": "Données : Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu",
   "sources": [
     {
@@ -11,13 +11,13 @@
       "nom": "FrenchWeb",
       "etat": "ok",
       "articles_lus": 30,
-      "articles_levees": 3
+      "articles_levees": 2
     },
     {
       "nom": "Maddyness",
       "etat": "ok",
       "articles_lus": 10,
-      "articles_levees": 2
+      "articles_levees": 0
     },
     {
       "nom": "EU-Startups",
