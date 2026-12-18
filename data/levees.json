@@ -1,11 +1,11 @@
 {
-  "mis_a_jour": "2026-12-18T13:25:56+00:00",
+  "mis_a_jour": "2026-12-18T14:26:53+00:00",
   "attribution": "Données : Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu",
   "sources": [
     {
       "nom": "Tech.eu",
       "etat": "ok",
-      "levees": 42
+      "levees": 43
     },
     {
       "nom": "FrenchWeb",
@@ -32,6 +32,26 @@
     }
   ],
   "levees": [
+    {
+      "id": "A109FBC4-AE2E-48FC-92E8-03C68FEFD692",
+      "date": "2026-12-18",
+      "entreprise": "Selma Finance",
+      "pays": "Switzerland",
+      "ville": "Helsinki",
+      "secteurs": [
+        "Fintech"
+      ],
+      "montant_eur": 1300000,
+      "stade": "Other",
+      "investisseurs": [
+        "Republic Europe"
+      ],
+      "source": "startupticker.ch",
+      "confiance": "high",
+      "lien": "https://funding.tech.eu/deals/A109FBC4-AE2E-48FC-92E8-03C68FEFD692",
+      "vue_le": "2026-12-18",
+      "presse": []
+    },
     {
       "id": "214995CE-D3C2-4A2C-A839-6C20DF2D1D93",
       "date": "2026-12-16",
