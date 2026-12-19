@@ -1,11 +1,11 @@
 {
-  "mis_a_jour": "2026-12-18T14:26:53+00:00",
+  "mis_a_jour": "2026-12-19T12:48:09+00:00",
   "attribution": "Données : Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu",
   "sources": [
     {
       "nom": "Tech.eu",
       "etat": "ok",
-      "levees": 43
+      "levees": 42
     },
     {
       "nom": "FrenchWeb",
@@ -21,8 +21,9 @@
     },
     {
       "nom": "EU-Startups",
-      "etat": "erreur",
-      "detail": "HTTPError: HTTP Error 403: Forbidden"
+      "etat": "ok",
+      "articles_lus": 10,
+      "articles_levees": 5
     },
     {
       "nom": "Sifted",
@@ -50,6 +51,26 @@
       "confiance": "high",
       "lien": "https://funding.tech.eu/deals/A109FBC4-AE2E-48FC-92E8-03C68FEFD692",
       "vue_le": "2026-12-18",
+      "presse": []
+    },
+    {
+      "id": "52A0F455-A5F0-489C-995E-C45E4EC94B93",
+      "date": "2026-12-18",
+      "entreprise": "Food Brewer",
+      "pays": "Switzerland",
+      "ville": "Horgen",
+      "secteurs": [
+        "Agritech"
+      ],
+      "montant_eur": 9715994,
+      "stade": "Other",
+      "investisseurs": [
+        "new investors"
+      ],
+      "source": "greenqueen.com.hk",
+      "confiance": "low",
+      "lien": "https://funding.tech.eu/deals/52A0F455-A5F0-489C-995E-C45E4EC94B93",
+      "vue_le": "2026-12-19",
       "presse": []
     },
     {
@@ -1692,13 +1713,7 @@
       "confiance": "high",
       "lien": "https://funding.tech.eu/deals/D3F69344-100B-4741-9073-E5420B132DBB",
       "vue_le": "2026-10-22",
-      "presse": [
-        {
-          "source": "Maddyness",
-          "titre": "Portée par Pigment, la French Tech lève 614,7 millions d’euros en octobre",
-          "lien": "https://www.maddyness.com/2026/11/03/portee-par-pigment-la-french-tech-leve-6147-millions-deuros-en-octobre/"
-        }
-      ]
+      "presse": []
     },
     {
       "id": "B00FA289-03E5-4124-A869-3A0F4B95A52D",
@@ -3335,6 +3350,51 @@
   ],
   "articles": [
     {
+      "source": "EU-Startups",
+      "titre": "With over 1,000 corporate customers, simpleclub secures €10 million to accelerate US expansion",
+      "lien": "https://www.eu-startups.com/2026/12/with-over-1000-corporate-customers-simpleclub-secures-e10-million-to-accelerate-us-expansion/",
+      "date": "2026-12-18",
+      "montant_texte": "€10 million",
+      "montant_eur_estime": 10000000,
+      "pays_ok": false
+    },
+    {
+      "source": "EU-Startups",
+      "titre": "Swedish marine technology company Candela secures €25 million to tackle urban congestion",
+      "lien": "https://www.eu-startups.com/2026/12/swedish-marine-technology-company-candela-secures-e25-million-to-tackle-urban-congestion/",
+      "date": "2026-12-18",
+      "montant_texte": "€25 million",
+      "montant_eur_estime": 25000000,
+      "pays_ok": false
+    },
+    {
+      "source": "EU-Startups",
+      "titre": "Munich-based enmacc secures €75 million to accelerate the digitalisation of Europe’s energy trading markets",
+      "lien": "https://www.eu-startups.com/2026/12/munich-based-enmacc-secures-e75-million-to-accelerate-the-digitalisation-of-europes-energy-trading-markets/",
+      "date": "2026-12-18",
+      "montant_texte": "€75 million",
+      "montant_eur_estime": 75000000,
+      "pays_ok": false
+    },
+    {
+      "source": "EU-Startups",
+      "titre": "Breaking Europe’s dependence on US cybertech: Sablefell secures €6.5 million for sovereign AI defences",
+      "lien": "https://www.eu-startups.com/2026/12/breaking-europes-dependence-on-us-cyber-technology-sablefell-secures-e6-5-million-for-sovereign-ai-defences/",
+      "date": "2026-12-18",
+      "montant_texte": "€6.5 million",
+      "montant_eur_estime": 6500000,
+      "pays_ok": false
+    },
+    {
+      "source": "EU-Startups",
+      "titre": "Irish investor Yield Lab Europe raises €50 million to back the next generation of AgriFoodTech startups",
+      "lien": "https://www.eu-startups.com/2026/12/irish-investor-yield-lab-europe-raises-e50-million-to-back-the-next-generation-of-agrifoodtech-startups/",
+      "date": "2026-12-17",
+      "montant_texte": "€50 million",
+      "montant_eur_estime": 50000000,
+      "pays_ok": false
+    },
+    {
       "source": "Sifted",
       "titre": "SpaceX alum raises $10m pre-seed to launch low-cost missions to Mars",
       "lien": "https://sifted.eu/articles/lore-space-spacex-alum-pre-seed-round/",
@@ -4520,78 +4580,6 @@
       "date": "2026-11-04",
       "montant_texte": "€20 million",
       "montant_eur_estime": 20000000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Turning pollution into everyday products – Southampton’s Virdi raises €2.6 million to transform waste",
-      "lien": "https://www.eu-startups.com/2026/11/turning-pollution-into-everyday-products-southamptons-virdi-raises-e2-6-million-to-transform-waste/",
-      "date": "2026-11-03",
-      "montant_texte": "€2.6 million",
-      "montant_eur_estime": 2600000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Tallia raises €4 million to bring AI-powered research and review to tax firms",
-      "lien": "https://www.eu-startups.com/2026/11/london-based-tallia-raises-e4-million-to-bring-ai-powered-research-and-review-to-tax-firms/",
-      "date": "2026-11-03",
-      "montant_texte": "€4 million",
-      "montant_eur_estime": 4000000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Solo VC Robin Capital closes €15 million second fund to back AI, robotics and space startups",
-      "lien": "https://www.eu-startups.com/2026/11/solo-vc-robin-capital-closes-e15-million-second-fund-to-back-ai-robotics-and-space-startups/",
-      "date": "2026-11-03",
-      "montant_texte": "€15 million",
-      "montant_eur_estime": 15000000,
-      "pays_ok": false
-    },
-    {
-      "source": "Maddyness",
-      "titre": "Portée par Pigment, la French Tech lève 614,7 millions d’euros en octobre",
-      "lien": "https://www.maddyness.com/2026/11/03/portee-par-pigment-la-french-tech-leve-6147-millions-deuros-en-octobre/",
-      "date": "2026-11-03",
-      "montant_texte": "614,7 millions d’euros",
-      "montant_eur_estime": 614700000,
-      "pays_ok": true
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "FreightTech startup Conlio secures €6.4 million to expand AI-powered financial automation across Europe",
-      "lien": "https://www.eu-startups.com/2026/11/freighttech-startup-conlio-secures-e6-4-million-to-expand-ai-powered-financial-automation-across-europe/",
-      "date": "2026-11-03",
-      "montant_texte": "€6.4 million",
-      "montant_eur_estime": 6400000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Following Austria’s first commercial satellite launch, Tumbleweed raises €6.9 million to accelerate space missions",
-      "lien": "https://www.eu-startups.com/2026/11/following-austrias-first-commercial-satellite-launch-tumbleweed-raises-e6-9-million-to-accelerate-space-missions/",
-      "date": "2026-11-03",
-      "montant_texte": "€6.9 million",
-      "montant_eur_estime": 6900000,
-      "pays_ok": false
-    },
-    {
-      "source": "Sifted",
-      "titre": "Ex-LocalGlobe partner closes $17m debut fund",
-      "lien": "https://sifted.eu/articles/evertrue-capital-closes-17m-debut-fund/",
-      "date": "2026-11-03",
-      "montant_texte": "$17m",
-      "montant_eur_estime": 15130000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Evertrue Capital raises €15 million debut fund backed by British Business Bank and Phoenix Court",
-      "lien": "https://www.eu-startups.com/2026/11/4-evertrue-capital-raises-e15-million-debut-fund-backed-by-british-business-bank-and-phoenix-court/",
-      "date": "2026-11-03",
-      "montant_texte": "€15 million",
-      "montant_eur_estime": 15000000,
       "pays_ok": false
     }
   ]
