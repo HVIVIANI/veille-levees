@@ -1,11 +1,11 @@
 {
-  "mis_a_jour": "2026-12-19T13:38:05+00:00",
+  "mis_a_jour": "2026-12-20T12:53:41+00:00",
   "attribution": "Données : Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu",
   "sources": [
     {
       "nom": "Tech.eu",
       "etat": "ok",
-      "levees": 42
+      "levees": 41
     },
     {
       "nom": "FrenchWeb",
@@ -3330,22 +3330,6 @@
       "lien": "https://www.eu-startups.com/2026/11/with-a-new-equity-round-in-sight-candi-solar-secures-e44-million-for-solar-projects-in-india/",
       "montant_texte": "€44 million",
       "montant_eur_estime": 44000000
-    },
-    {
-      "date": "2026-11-04",
-      "titre": "STATION F unveils 2026 Future 40 as its startups raise a record €2 billion",
-      "source": "EU-Startups",
-      "lien": "https://www.eu-startups.com/2026/11/station-f-unveils-2026-future-40-as-its-startups-raise-a-record-e2-billion/",
-      "montant_texte": "€2 billion",
-      "montant_eur_estime": 2000000000
-    },
-    {
-      "date": "2026-11-04",
-      "titre": "Exclusive: Top 10 largest investments by EIC in 2026 – so far",
-      "source": "EU-Startups",
-      "lien": "https://www.eu-startups.com/2026/11/exclusive-top-10-largest-investments-by-eic-in-2026-so-far/",
-      "montant_texte": null,
-      "montant_eur_estime": null
     }
   ],
   "articles": [
@@ -4508,78 +4492,6 @@
       "date": "2026-11-05",
       "montant_texte": "€10 million",
       "montant_eur_estime": 10000000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Tired of Roku and the like? Spain’s Titan OS just raised €40 million to provide you with an alternative.",
-      "lien": "https://www.eu-startups.com/2026/11/tired-of-roku-and-the-like-spains-titan-os-just-raised-e40-million-to-provide-you-with-an-alternative/",
-      "date": "2026-11-04",
-      "montant_texte": "€40 million",
-      "montant_eur_estime": 40000000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "STATION F unveils 2026 Future 40 as its startups raise a record €2 billion",
-      "lien": "https://www.eu-startups.com/2026/11/station-f-unveils-2026-future-40-as-its-startups-raise-a-record-e2-billion/",
-      "date": "2026-11-04",
-      "montant_texte": "€2 billion",
-      "montant_eur_estime": 2000000000,
-      "pays_ok": true
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Rotterdam’s Hardt Hyperloop secures multi-million-euro funding to bounce back from bankruptcy and expand into the Americas",
-      "lien": "https://www.eu-startups.com/2026/11/rotterdams-hardt-hyperloop-secures-multi-million-euro-funding-to-bounce-back-from-bankruptcy-and-expand-into-the-americas/",
-      "date": "2026-11-04",
-      "montant_texte": null,
-      "montant_eur_estime": null,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Return secures €835 million financing to expand battery storage capacity in Germany",
-      "lien": "https://www.eu-startups.com/2026/11/return-secures-e835-million-financing-to-expand-battery-storage-capacity-in-germany/",
-      "date": "2026-11-04",
-      "montant_texte": "€835 million",
-      "montant_eur_estime": 835000000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Manchester-based Crediflow AI secures €1.8 million to automate commercial loan processing",
-      "lien": "https://www.eu-startups.com/2026/11/manchester-based-crediflow-ai-secures-e1-8-million-to-automate-commercial-loan-processing/",
-      "date": "2026-11-04",
-      "montant_texte": "€1.8 million",
-      "montant_eur_estime": 1800000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Leipzig-based JawBuddy raises €818k to help people reduce jaw pain, bruxism, and TMJ-related tension",
-      "lien": "https://www.eu-startups.com/2026/11/leipzig-based-jawbuddy-raises-e818k-to-help-people-reduce-jaw-pain-bruxism-and-tmj-related-tension/",
-      "date": "2026-11-04",
-      "montant_texte": "€818k",
-      "montant_eur_estime": 818000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Exclusive: Top 10 largest investments by EIC in 2026 – so far",
-      "lien": "https://www.eu-startups.com/2026/11/exclusive-top-10-largest-investments-by-eic-in-2026-so-far/",
-      "date": "2026-11-04",
-      "montant_texte": null,
-      "montant_eur_estime": null,
-      "pays_ok": true
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Copenhagen’s Biograil raises €20 million for oral drug delivery device designed as an alternative to injections",
-      "lien": "https://www.eu-startups.com/2026/11/copenhagens-biograil-raises-e20-million-for-oral-drug-delivery-device-designed-as-an-alternative-to-injections/",
-      "date": "2026-11-04",
-      "montant_texte": "€20 million",
-      "montant_eur_estime": 20000000,
       "pays_ok": false
     }
   ]
