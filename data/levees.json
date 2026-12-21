@@ -1,5 +1,5 @@
 {
-  "mis_a_jour": "2026-12-20T13:49:40+00:00",
+  "mis_a_jour": "2026-12-21T16:17:04+00:00",
   "attribution": "Données : Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu",
   "sources": [
     {
@@ -23,13 +23,13 @@
       "nom": "EU-Startups",
       "etat": "ok",
       "articles_lus": 10,
-      "articles_levees": 5
+      "articles_levees": 4
     },
     {
       "nom": "Sifted",
       "etat": "ok",
       "articles_lus": 24,
-      "articles_levees": 4
+      "articles_levees": 2
     }
   ],
   "levees": [
@@ -3335,6 +3335,33 @@
   "articles": [
     {
       "source": "EU-Startups",
+      "titre": "Sweden’s TekSiC raises €978.14k to build a European supply of semi-insulating SiC wafers",
+      "lien": "https://www.eu-startups.com/2026/12/swedens-teksic-raises-e978-14k-to-build-a-european-supply-of-semi-insulating-sic-wafers/",
+      "date": "2026-12-21",
+      "montant_texte": "€978.14k",
+      "montant_eur_estime": 978140,
+      "pays_ok": false
+    },
+    {
+      "source": "EU-Startups",
+      "titre": "Dutch AI startup Desert Ant Labs raises €21 million to turn your cellphone into a data centre",
+      "lien": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
+      "date": "2026-12-21",
+      "montant_texte": "€21 million",
+      "montant_eur_estime": 21000000,
+      "pays_ok": false
+    },
+    {
+      "source": "EU-Startups",
+      "titre": "As European mobility VC funding hits a seven-year low, EIT Urban Mobility outlines €16 million funding opportunity",
+      "lien": "https://www.eu-startups.com/2026/12/as-european-mobility-vc-funding-hits-a-seven-year-low-eit-urban-mobility-outlines-e16-million-funding-opportunity/",
+      "date": "2026-12-21",
+      "montant_texte": "€16 million",
+      "montant_eur_estime": 16000000,
+      "pays_ok": false
+    },
+    {
+      "source": "EU-Startups",
       "titre": "With over 1,000 corporate customers, simpleclub secures €10 million to accelerate US expansion",
       "lien": "https://www.eu-startups.com/2026/12/with-over-1000-corporate-customers-simpleclub-secures-e10-million-to-accelerate-us-expansion/",
       "date": "2026-12-18",
@@ -4420,78 +4447,6 @@
       "date": "2026-11-06",
       "montant_texte": "€2.95 million",
       "montant_eur_estime": 2950000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Top 50: Women business angels shaping European Tech",
-      "lien": "https://www.eu-startups.com/2026/11/top-50-women-business-angels-shaping-european-tech/",
-      "date": "2026-11-05",
-      "montant_texte": null,
-      "montant_eur_estime": null,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "The EIC confirms €1.8 billion for startups in 2027, with expanded defence and women-led startup support",
-      "lien": "https://www.eu-startups.com/2026/11/the-eic-confirms-e1-8-billion-for-startups-and-deeptech-in-2027-with-expanded-defence-and-women-led-startup-support/",
-      "date": "2026-11-05",
-      "montant_texte": "€1.8 billion",
-      "montant_eur_estime": 1800000000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Stockholm’s Green Voltis raises €13.5 million to operate and trade battery storage across European power markets using AI",
-      "lien": "https://www.eu-startups.com/2026/11/stockholms-green-voltis-raises-e13-5-million-to-operate-and-trade-battery-storage-across-european-power-markets-using-ai/",
-      "date": "2026-11-05",
-      "montant_texte": "€13.5 million",
-      "montant_eur_estime": 13500000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Sequoia Capital raises around €8.9 billion in new funds and closes London office; most local partners opt to stay in Europe",
-      "lien": "https://www.eu-startups.com/2026/11/sequoia-capital-raises-around-e8-9-billion-in-new-funds-and-closes-london-office-most-local-partners-opt-to-stay-in-europe/",
-      "date": "2026-11-05",
-      "montant_texte": "€8.9 billion",
-      "montant_eur_estime": 8900000000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Oxford’s FluoRok raises €26.64 million to scale fluorochemical production without hazardous hydrogen fluoride",
-      "lien": "https://www.eu-startups.com/2026/11/oxfords-fluorok-raises-e26-64-million-to-scale-fluorochemical-production-without-the-hazardous-hydrogen-fluoride/",
-      "date": "2026-11-05",
-      "montant_texte": "€26.64 million",
-      "montant_eur_estime": 26640000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Germany’s VÆRIDION raises €124 million to bring electric regional flights closer to reality",
-      "lien": "https://www.eu-startups.com/2026/11/germanys-vaeridion-raises-e124-million-to-bring-electric-regional-flights-closer-to-reality/",
-      "date": "2026-11-05",
-      "montant_texte": "€124 million",
-      "montant_eur_estime": 124000000,
-      "pays_ok": false
-    },
-    {
-      "source": "Sifted",
-      "titre": "Exclusive: Helsing CEO backs AI learning startup Mindmax in £2.5m raise",
-      "lien": "https://sifted.eu/articles/memrise-mindmax-helsing-funding-round-memory/",
-      "date": "2026-11-05",
-      "montant_texte": "£2.5m",
-      "montant_eur_estime": 2875000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Barcelona’s Kabilio raises €10 million to deploy its AI accounting agent as client base nears 500 firms",
-      "lien": "https://www.eu-startups.com/2026/11/barcelonas-kabilio-raises-e10-million-to-deploy-its-ai-accounting-agent-as-client-base-nears-500-firms/",
-      "date": "2026-11-05",
-      "montant_texte": "€10 million",
-      "montant_eur_estime": 10000000,
       "pays_ok": false
     }
   ]
