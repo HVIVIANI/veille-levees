@@ -1,5 +1,5 @@
 {
-  "mis_a_jour": "2026-12-21T17:15:30+00:00",
+  "mis_a_jour": "2026-12-22T14:39:15+00:00",
   "attribution": "Données : Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu",
   "sources": [
     {
@@ -11,7 +11,7 @@
       "nom": "FrenchWeb",
       "etat": "ok",
       "articles_lus": 30,
-      "articles_levees": 1
+      "articles_levees": 2
     },
     {
       "nom": "Maddyness",
@@ -23,7 +23,7 @@
       "nom": "EU-Startups",
       "etat": "ok",
       "articles_lus": 10,
-      "articles_levees": 4
+      "articles_levees": 6
     },
     {
       "nom": "Sifted",
@@ -3180,6 +3180,14 @@
   ],
   "presse_seule": [
     {
+      "date": "2026-12-22",
+      "titre": "SAP en discussions exclusives pour racheter PIGMENT, deux mois après sa levée de 223 millions d’euros",
+      "source": "FrenchWeb",
+      "lien": "https://www.frenchweb.fr/breaking-news/sap-en-discussions-exclusives-pour-racheter-pigment-deux-mois-apres-sa-levee-de-223-millions-d-euros/03470cb9-5e8d-4244-bf1d-a60f6b12a495?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
+      "montant_texte": "223 millions d’euros",
+      "montant_eur_estime": 223000000
+    },
+    {
       "date": "2026-12-10",
       "titre": "Passée par Y Combinator, soutenue par Blast et Kima Ventures, Gojiberry lève 4 millions de dollars",
       "source": "Maddyness",
@@ -3322,17 +3330,63 @@
       "lien": "https://www.frenchweb.fr/breaking-news/agile-robots-leve-425-millions-d-euros-aupres-de-softbank-et-nvidia-pour-accelerer-dans-la-physical-ai/a6075547-dc13-4525-84de-ac51832f9f3b?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
       "montant_texte": "425 millions d’euros",
       "montant_eur_estime": 425000000
-    },
-    {
-      "date": "2026-11-06",
-      "titre": "With a new equity round in sight, Candi Solar secures €44 million for solar projects in India",
-      "source": "EU-Startups",
-      "lien": "https://www.eu-startups.com/2026/11/with-a-new-equity-round-in-sight-candi-solar-secures-e44-million-for-solar-projects-in-india/",
-      "montant_texte": "€44 million",
-      "montant_eur_estime": 44000000
     }
   ],
   "articles": [
+    {
+      "source": "EU-Startups",
+      "titre": "Stockholm’s CytaCoat raises €6.23 million to tackle device-related hospital infections with anti-biofilm coatings",
+      "lien": "https://www.eu-startups.com/2026/12/stockholms-cytacoat-raises-e6-23-million-to-tackle-device-related-hospital-infections-with-anti-biofilm-coatings/",
+      "date": "2026-12-22",
+      "montant_texte": "€6.23 million",
+      "montant_eur_estime": 6230000,
+      "pays_ok": false
+    },
+    {
+      "source": "FrenchWeb",
+      "titre": "SAP en discussions exclusives pour racheter PIGMENT, deux mois après sa levée de 223 millions d’euros",
+      "lien": "https://www.frenchweb.fr/breaking-news/sap-en-discussions-exclusives-pour-racheter-pigment-deux-mois-apres-sa-levee-de-223-millions-d-euros/03470cb9-5e8d-4244-bf1d-a60f6b12a495?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
+      "date": "2026-12-22",
+      "montant_texte": "223 millions d’euros",
+      "montant_eur_estime": 223000000,
+      "pays_ok": true
+    },
+    {
+      "source": "EU-Startups",
+      "titre": "Quantum Systems raises additional Series D capital with €10 billion valuation to become Germany’s fourth ‘decacorn’",
+      "lien": "https://www.eu-startups.com/2026/12/quantum-systems-raises-additional-series-d-capital-with-e10-billion-valuation-to-become-germanys-fourth-decacorn/",
+      "date": "2026-12-22",
+      "montant_texte": "€10 billion",
+      "montant_eur_estime": 10000000000,
+      "pays_ok": false
+    },
+    {
+      "source": "Sifted",
+      "titre": "Quantum Systems hits $11bn valuation with fresh funding",
+      "lien": "https://sifted.eu/articles/quantum-systems-hits-11bn-valuation-with-fresh-funding/",
+      "date": "2026-12-22",
+      "montant_texte": "$11bn",
+      "montant_eur_estime": 9790000000,
+      "pays_ok": false
+    },
+    {
+      "source": "EU-Startups",
+      "titre": "Lord of the Rings-inspired Earendil raises €23 million for open-source AI agents",
+      "lien": "https://www.eu-startups.com/2026/12/lord-of-the-rings-inspired-earendil-raises-e23-million-for-open-source-ai-agents/",
+      "date": "2026-12-22",
+      "montant_texte": "€23 million",
+      "montant_eur_estime": 23000000,
+      "pays_ok": false
+    },
+    {
+      "source": "EU-Startups",
+      "titre": "Delft-based OASYS NOW raises €3 million to help hospitals unlock patient data without sharing identities",
+      "lien": "https://www.eu-startups.com/2026/12/delft-based-oasys-now-raises-e3-million-to-help-hospitals-unlock-patient-data-without-sharing-identities/",
+      "date": "2026-12-22",
+      "montant_texte": "€3 million",
+      "montant_eur_estime": 3000000,
+      "pays_ok": false
+    },
     {
       "source": "EU-Startups",
       "titre": "Sweden’s TekSiC raises €978.14k to build a European supply of semi-insulating SiC wafers",
@@ -4402,51 +4456,6 @@
       "date": "2026-11-09",
       "montant_texte": "€125 million",
       "montant_eur_estime": 125000000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "With a new equity round in sight, Candi Solar secures €44 million for solar projects in India",
-      "lien": "https://www.eu-startups.com/2026/11/with-a-new-equity-round-in-sight-candi-solar-secures-e44-million-for-solar-projects-in-india/",
-      "date": "2026-11-06",
-      "montant_texte": "€44 million",
-      "montant_eur_estime": 44000000,
-      "pays_ok": true
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Oxford spin-out Alethio Therapeutics raises €80.46 million Series A to advance targeted blood cancer therapies",
-      "lien": "https://www.eu-startups.com/2026/11/oxford-spin-out-alethio-therapeutics-raises-e80-46-million-series-a-to-advance-targeted-blood-cancer-therapies/",
-      "date": "2026-11-06",
-      "montant_texte": "€80.46 million",
-      "montant_eur_estime": 80460000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Helsinki’s Vensum Power secures €9 million to scale its software-defined power conversion platform",
-      "lien": "https://www.eu-startups.com/2026/11/helsinkis-vensum-power-secures-e9-million-to-scale-its-software-defined-power-conversion-platform/",
-      "date": "2026-11-06",
-      "montant_texte": "€9 million",
-      "montant_eur_estime": 9000000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "DefenceTech unicorn TEKEVER strengthens Nordic ambitions amid €520 million funding round",
-      "lien": "https://www.eu-startups.com/2026/11/defencetech-unicorn-tekever-strengthens-nordic-ambitions-amid-e520-million-funding-round/",
-      "date": "2026-11-06",
-      "montant_texte": "€520 million",
-      "montant_eur_estime": 520000000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Bioliberty raises €2.95 million to bring its AI-powered rehabilitation technology into the home",
-      "lien": "https://www.eu-startups.com/2026/11/bioliberty-raises-e2-95-million-to-bring-its-ai-powered-rehabilitation-technology-into-the-home/",
-      "date": "2026-11-06",
-      "montant_texte": "€2.95 million",
-      "montant_eur_estime": 2950000,
       "pays_ok": false
     }
   ]
