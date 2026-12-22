@@ -1,5 +1,5 @@
 {
-  "mis_a_jour": "2026-12-22T14:39:15+00:00",
+  "mis_a_jour": "2026-12-22T15:19:23+00:00",
   "attribution": "Données : Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu",
   "sources": [
     {
@@ -29,7 +29,7 @@
       "nom": "Sifted",
       "etat": "ok",
       "articles_lus": 24,
-      "articles_levees": 2
+      "articles_levees": 1
     }
   ],
   "levees": [
