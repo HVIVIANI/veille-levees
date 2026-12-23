@@ -1,5 +1,5 @@
 {
-  "mis_a_jour": "2026-12-22T15:19:23+00:00",
+  "mis_a_jour": "2026-12-23T14:23:57+00:00",
   "attribution": "Données : Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu",
   "sources": [
     {
@@ -23,7 +23,7 @@
       "nom": "EU-Startups",
       "etat": "ok",
       "articles_lus": 10,
-      "articles_levees": 6
+      "articles_levees": 5
     },
     {
       "nom": "Sifted",
@@ -3335,6 +3335,33 @@
   "articles": [
     {
       "source": "EU-Startups",
+      "titre": "Sweden’s Einride secures over €18.72 million in non-dilutive financing backed by a new customer contract",
+      "lien": "https://www.eu-startups.com/2026/12/swedens-einride-secures-over-e18-72-million-in-non-dilutive-financing-backed-by-a-new-customer-contract/",
+      "date": "2026-12-23",
+      "montant_texte": "€18.72 million",
+      "montant_eur_estime": 18720000,
+      "pays_ok": false
+    },
+    {
+      "source": "EU-Startups",
+      "titre": "Catalonia backs Qilimanjaro Quantum Tech with €4.5 million as Spain builds domestic quantum capabilities",
+      "lien": "https://www.eu-startups.com/2026/12/catalonia-backs-qilimanjaro-quantum-tech-with-e4-5-million-as-spain-builds-domestic-quantum-capabilities/",
+      "date": "2026-12-23",
+      "montant_texte": "€4.5 million",
+      "montant_eur_estime": 4500000,
+      "pays_ok": false
+    },
+    {
+      "source": "EU-Startups",
+      "titre": "Bionic hand developer BionIT Labs raises €6.7 million to bring its technology to humanoid robots",
+      "lien": "https://www.eu-startups.com/2026/12/bionic-hand-developer-bionit-labs-raises-e6-7-million-to-bring-its-technology-to-humanoid-robots/",
+      "date": "2026-12-23",
+      "montant_texte": "€6.7 million",
+      "montant_eur_estime": 6700000,
+      "pays_ok": false
+    },
+    {
+      "source": "EU-Startups",
       "titre": "Stockholm’s CytaCoat raises €6.23 million to tackle device-related hospital infections with anti-biofilm coatings",
       "lien": "https://www.eu-startups.com/2026/12/stockholms-cytacoat-raises-e6-23-million-to-tackle-device-related-hospital-infections-with-anti-biofilm-coatings/",
       "date": "2026-12-22",
@@ -3385,6 +3412,15 @@
       "date": "2026-12-22",
       "montant_texte": "€3 million",
       "montant_eur_estime": 3000000,
+      "pays_ok": false
+    },
+    {
+      "source": "EU-Startups",
+      "titre": "AI startup Petrichor raises €2.6 million in record-breaking Western Balkan pre-Seed round",
+      "lien": "https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/",
+      "date": "2026-12-22",
+      "montant_texte": "€2.6 million",
+      "montant_eur_estime": 2600000,
       "pays_ok": false
     },
     {
