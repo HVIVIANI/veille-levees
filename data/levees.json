@@ -1,11 +1,11 @@
 {
-  "mis_a_jour": "2026-12-23T15:14:34+00:00",
+  "mis_a_jour": "2026-12-24T14:25:10+00:00",
   "attribution": "Données : Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu",
   "sources": [
     {
       "nom": "Tech.eu",
       "etat": "ok",
-      "levees": 41
+      "levees": 38
     },
     {
       "nom": "FrenchWeb",
