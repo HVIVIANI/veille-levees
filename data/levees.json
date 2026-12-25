@@ -1,11 +1,11 @@
 {
-  "mis_a_jour": "2026-12-24T15:08:25+00:00",
+  "mis_a_jour": "2026-12-25T14:19:21+00:00",
   "attribution": "Données : Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu",
   "sources": [
     {
       "nom": "Tech.eu",
       "etat": "ok",
-      "levees": 38
+      "levees": 36
     },
     {
       "nom": "FrenchWeb",
@@ -1477,13 +1477,7 @@
       "confiance": "high",
       "lien": "https://funding.tech.eu/deals/FCA12B8D-52CD-4F62-85A4-156E33445B7D",
       "vue_le": "2026-11-13",
-      "presse": [
-        {
-          "source": "EU-Startups",
-          "titre": "France’s Calogena secures €40 million EU grant to build its first commercial nuclear reactor",
-          "lien": "https://www.eu-startups.com/2026/11/frances-calogena-secures-e40-million-eu-grant-to-build-its-first-commercial-nuclear-reactor/"
-        }
-      ]
+      "presse": []
     },
     {
       "id": "238132FB-9A7E-4042-85BB-B59E9B8FBDFE",
@@ -4420,78 +4414,6 @@
       "date": "2026-11-10",
       "montant_texte": "$25m",
       "montant_eur_estime": 22250000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Palantir alumni-founded DefenceTech Onodrim hits unicorn status with €268.01 million raise",
-      "lien": "https://www.eu-startups.com/2026/11/palantir-alumni-founded-dutch-defencetech-scale-up-onodrim-hits-unicorn-status-after-raising-e268-01-million/",
-      "date": "2026-11-09",
-      "montant_texte": "€268.01 million",
-      "montant_eur_estime": 268010000,
-      "pays_ok": false
-    },
-    {
-      "source": "Sifted",
-      "titre": "Onodrim raises $300m as European defence rollups heat up",
-      "lien": "https://sifted.eu/articles/onodrim-300-european-defence-rollup/",
-      "date": "2026-11-09",
-      "montant_texte": "$300m",
-      "montant_eur_estime": 267000000,
-      "pays_ok": false
-    },
-    {
-      "source": "Sifted",
-      "titre": "Monzo in talks to raise up to £500m, reports say",
-      "lien": "https://sifted.eu/articles/monzo-to-raise-up-to-500m/",
-      "date": "2026-11-09",
-      "montant_texte": "£500m",
-      "montant_eur_estime": 575000000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Marble Imaging raises €6 million to build Germany’s first commercial very-high-resolution satellite constellation",
-      "lien": "https://www.eu-startups.com/2026/11/marble-imaging-raises-e6-million-to-build-germanys-first-commercial-very-high-resolution-satellite-constellation/",
-      "date": "2026-11-09",
-      "montant_texte": "€6 million",
-      "montant_eur_estime": 6000000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Jülich-based SRTD Biotech secures €31.5 million to develop precision mRNA therapies targeting diseased cells",
-      "lien": "https://www.eu-startups.com/2026/11/julich-based-srtd-biotech-secures-e31-5-million-to-develop-precision-mrna-therapies-targeting-diseased-cells/",
-      "date": "2026-11-09",
-      "montant_texte": "€31.5 million",
-      "montant_eur_estime": 31500000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "From tending graves to raising €1.7 million: Memora sets out to modernise Europe’s cemeteries",
-      "lien": "https://www.eu-startups.com/2026/11/from-tending-graves-to-raising-e1-7-million-memora-sets-out-to-modernise-europes-cemeteries/",
-      "date": "2026-11-09",
-      "montant_texte": "€1.7 million",
-      "montant_eur_estime": 1700000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "France’s Calogena secures €40 million EU grant to build its first commercial nuclear reactor",
-      "lien": "https://www.eu-startups.com/2026/11/frances-calogena-secures-e40-million-eu-grant-to-build-its-first-commercial-nuclear-reactor/",
-      "date": "2026-11-09",
-      "montant_texte": "€40 million",
-      "montant_eur_estime": 40000000,
-      "pays_ok": true
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Bulgaria’s BlackPeak Capital reaches €125 million first close for new Southeast Europe growth fund",
-      "lien": "https://www.eu-startups.com/2026/11/bulgarias-blackpeak-capital-reaches-e125-million-first-close-for-new-southeast-europe-growth-fund/",
-      "date": "2026-11-09",
-      "montant_texte": "€125 million",
-      "montant_eur_estime": 125000000,
       "pays_ok": false
     }
   ]
