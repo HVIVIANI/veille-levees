@@ -1,11 +1,11 @@
 {
-  "mis_a_jour": "2026-12-25T15:14:57+00:00",
+  "mis_a_jour": "2026-12-26T13:45:32+00:00",
   "attribution": "Données : Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu",
   "sources": [
     {
       "nom": "Tech.eu",
       "etat": "ok",
-      "levees": 36
+      "levees": 35
     },
     {
       "nom": "FrenchWeb",
@@ -4396,24 +4396,6 @@
       "date": "2026-11-11",
       "montant_texte": "£5m",
       "montant_eur_estime": 5750000,
-      "pays_ok": false
-    },
-    {
-      "source": "Sifted",
-      "titre": "Exclusive: Nvidia bet Hiverge quietly raises $19.4m backed by Plural",
-      "lien": "https://sifted.eu/articles/nvidia-bet-hiverge-plural-raise/",
-      "date": "2026-11-10",
-      "montant_texte": "$19.4m",
-      "montant_eur_estime": 17266000,
-      "pays_ok": false
-    },
-    {
-      "source": "Sifted",
-      "titre": "AI accounting startup Sumary raises $25m seed",
-      "lien": "https://sifted.eu/articles/sumary-seed-fundraise/",
-      "date": "2026-11-10",
-      "montant_texte": "$25m",
-      "montant_eur_estime": 22250000,
       "pays_ok": false
     }
   ]
