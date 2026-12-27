@@ -1,11 +1,11 @@
 {
-  "mis_a_jour": "2026-12-26T14:28:13+00:00",
+  "mis_a_jour": "2026-12-27T14:00:17+00:00",
   "attribution": "Données : Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu",
   "sources": [
     {
       "nom": "Tech.eu",
       "etat": "ok",
-      "levees": 35
+      "levees": 33
     },
     {
       "nom": "FrenchWeb",
@@ -4379,24 +4379,6 @@
       "montant_texte": "425 millions d’euros",
       "montant_eur_estime": 425000000,
       "pays_ok": true
-    },
-    {
-      "source": "Sifted",
-      "titre": "Fractile confirms £540m raise first revealed by Sifted",
-      "lien": "https://sifted.eu/articles/fractile-confirms-540m-raise-first-revealed-by-sifted/",
-      "date": "2026-11-11",
-      "montant_texte": "£540m",
-      "montant_eur_estime": 621000000,
-      "pays_ok": false
-    },
-    {
-      "source": "Sifted",
-      "titre": "Defence startup Mistt raises £5m to build the ‘next GPS’ for autonomous systems and AI",
-      "lien": "https://sifted.eu/articles/defence-mistt-fundraise-next-gps-data-autonomous-systems-world-models/",
-      "date": "2026-11-11",
-      "montant_texte": "£5m",
-      "montant_eur_estime": 5750000,
-      "pays_ok": false
     }
   ]
 }
