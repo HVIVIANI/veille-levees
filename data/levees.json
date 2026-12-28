@@ -1,5 +1,5 @@
 {
-  "mis_a_jour": "2026-12-27T14:50:20+00:00",
+  "mis_a_jour": "2026-12-28T17:16:47+00:00",
   "attribution": "Données : Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu",
   "sources": [
     {
@@ -11,7 +11,7 @@
       "nom": "FrenchWeb",
       "etat": "ok",
       "articles_lus": 30,
-      "articles_levees": 2
+      "articles_levees": 1
     },
     {
       "nom": "Maddyness",
@@ -23,7 +23,7 @@
       "nom": "EU-Startups",
       "etat": "ok",
       "articles_lus": 10,
-      "articles_levees": 5
+      "articles_levees": 6
     },
     {
       "nom": "Sifted",
@@ -1306,13 +1306,7 @@
       "confiance": "high",
       "lien": "https://funding.tech.eu/deals/C2C5724A-EDFA-4616-8F3D-BA462B1E2730",
       "vue_le": "2026-11-20",
-      "presse": [
-        {
-          "source": "FrenchWeb",
-          "titre": "WELL lance son assistant IA sur WhatsApp et annonce une levée de 3,6 millions d’euros",
-          "lien": "https://www.frenchweb.fr/breaking-news/well-lance-son-assistant-ia-sur-whatsapp-et-annonce-une-levee-de-3-6-millions-d-euros/311dda84-d953-4de4-8526-9db6d5b373e3?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news"
-        }
-      ]
+      "presse": []
     },
     {
       "id": "8EC68FA5-70D2-4CA8-81A4-A8B143E06004",
@@ -1333,13 +1327,7 @@
       "confiance": "high",
       "lien": "https://funding.tech.eu/deals/8EC68FA5-70D2-4CA8-81A4-A8B143E06004",
       "vue_le": "2026-11-12",
-      "presse": [
-        {
-          "source": "Sifted",
-          "titre": "Exclusive: Orakl Oncology raises $34m to test cancer drugs on ‘virtual patients’",
-          "lien": "https://sifted.eu/articles/exclusive-orakl-oncology-fundraise/"
-        }
-      ]
+      "presse": []
     },
     {
       "id": "38405DFE-AA30-4DED-A57B-1B9BEBE1F21B",
@@ -3300,33 +3288,27 @@
       "lien": "https://www.eu-startups.com/2026/11/germanys-daisytuner-raises-e6-million-to-make-ai-models-run-faster-across-nvidia-amd-and-emerging-chips/",
       "montant_texte": "€6 million",
       "montant_eur_estime": 6000000
-    },
-    {
-      "date": "2026-11-12",
-      "titre": "UFORCE lève 595 millions d’euros pour transformer les drones ukrainiens en industrie mondiale de défense",
-      "source": "FrenchWeb",
-      "lien": "https://www.frenchweb.fr/breaking-news/uforce-leve-595-millions-d-euros-pour-transformer-les-drones-ukrainiens-en-industrie-mondiale-de-defense/9a32bdec-97df-43ca-a926-2e9e7bcec1af?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
-      "montant_texte": "595 millions d’euros",
-      "montant_eur_estime": 595000000
-    },
-    {
-      "date": "2026-11-12",
-      "titre": "SE3 lève 25,5 millions d’euros auprès d’ACCEL pour développer l’intelligence des drones autonomes",
-      "source": "FrenchWeb",
-      "lien": "https://www.frenchweb.fr/breaking-news/se3-leve-25-5-millions-d-euros-aupres-d-accel-pour-developper-l-intelligence-des-drones-autonomes/5752afd9-4110-4993-a167-7e6fab2e23fd?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
-      "montant_texte": "25,5 millions d’euros",
-      "montant_eur_estime": 25500000
-    },
-    {
-      "date": "2026-11-12",
-      "titre": "AGILE ROBOTS lève 425 millions d’euros auprès de SOFTBANK et NVIDIA pour accélérer dans la Physical AI",
-      "source": "FrenchWeb",
-      "lien": "https://www.frenchweb.fr/breaking-news/agile-robots-leve-425-millions-d-euros-aupres-de-softbank-et-nvidia-pour-accelerer-dans-la-physical-ai/a6075547-dc13-4525-84de-ac51832f9f3b?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
-      "montant_texte": "425 millions d’euros",
-      "montant_eur_estime": 425000000
     }
   ],
   "articles": [
+    {
+      "source": "EU-Startups",
+      "titre": "Oslo-based SomebodyMakeIt raises €570K in total funding, backed by Angry Birds’ Peter Vesterbacka",
+      "lien": "https://www.eu-startups.com/2026/12/oslo-based-somebodymakeit-raises-e570k-in-total-funding-backed-by-angry-birds-peter-vesterbacka/",
+      "date": "2026-12-28",
+      "montant_texte": "€570K",
+      "montant_eur_estime": 570000,
+      "pays_ok": false
+    },
+    {
+      "source": "EU-Startups",
+      "titre": "Malmö-based Crowdster raises €1.68 million to take its real estate crowdlending platform across Europe",
+      "lien": "https://www.eu-startups.com/2026/12/malmo-based-crowdster-raises-e1-68-million-to-take-its-real-estate-crowdlending-platform-across-europe/",
+      "date": "2026-12-28",
+      "montant_texte": "€1.68 million",
+      "montant_eur_estime": 1680000,
+      "pays_ok": false
+    },
     {
       "source": "EU-Startups",
       "titre": "Sweden’s Einride secures over €18.72 million in non-dilutive financing backed by a new customer contract",
@@ -4298,87 +4280,6 @@
       "montant_texte": "€2.9 million",
       "montant_eur_estime": 2900000,
       "pays_ok": false
-    },
-    {
-      "source": "FrenchWeb",
-      "titre": "WELL lance son assistant IA sur WhatsApp et annonce une levée de 3,6 millions d’euros",
-      "lien": "https://www.frenchweb.fr/breaking-news/well-lance-son-assistant-ia-sur-whatsapp-et-annonce-une-levee-de-3-6-millions-d-euros/311dda84-d953-4de4-8526-9db6d5b373e3?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
-      "date": "2026-11-12",
-      "montant_texte": "3,6 millions d’euros",
-      "montant_eur_estime": 3600000,
-      "pays_ok": true
-    },
-    {
-      "source": "FrenchWeb",
-      "titre": "UFORCE lève 595 millions d’euros pour transformer les drones ukrainiens en industrie mondiale de défense",
-      "lien": "https://www.frenchweb.fr/breaking-news/uforce-leve-595-millions-d-euros-pour-transformer-les-drones-ukrainiens-en-industrie-mondiale-de-defense/9a32bdec-97df-43ca-a926-2e9e7bcec1af?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
-      "date": "2026-11-12",
-      "montant_texte": "595 millions d’euros",
-      "montant_eur_estime": 595000000,
-      "pays_ok": true
-    },
-    {
-      "source": "FrenchWeb",
-      "titre": "SE3 lève 25,5 millions d’euros auprès d’ACCEL pour développer l’intelligence des drones autonomes",
-      "lien": "https://www.frenchweb.fr/breaking-news/se3-leve-25-5-millions-d-euros-aupres-d-accel-pour-developper-l-intelligence-des-drones-autonomes/5752afd9-4110-4993-a167-7e6fab2e23fd?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
-      "date": "2026-11-12",
-      "montant_texte": "25,5 millions d’euros",
-      "montant_eur_estime": 25500000,
-      "pays_ok": true
-    },
-    {
-      "source": "FrenchWeb",
-      "titre": "Pourquoi SINGULAR investit 25 millions de dollars dans une startup comptable de moins de deux ans",
-      "lien": "https://www.frenchweb.fr/pourquoi-singular-investit-25-millions-de-dollars-dans-une-startup-comptable-de-moins-de-deux-ans/900000037?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-      "date": "2026-11-12",
-      "montant_texte": "25 millions de dollars",
-      "montant_eur_estime": 22250000,
-      "pays_ok": false
-    },
-    {
-      "source": "FrenchWeb",
-      "titre": "FRACTILE lève 649 millions d’euros : pourquoi les investisseurs valorisent à 6,3 milliards une puce d’IA encore non commercialisée",
-      "lien": "https://www.frenchweb.fr/fractile-leve-649-millions-d-euros-pourquoi-les-investisseurs-valorisent-a-6-3-milliards-une-puce-d-ia-encore-non-commercialisee/900000040?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-      "date": "2026-11-12",
-      "montant_texte": "649 millions d’euros",
-      "montant_eur_estime": 649000000,
-      "pays_ok": false
-    },
-    {
-      "source": "Sifted",
-      "titre": "Exclusive: Orakl Oncology raises $34m to test cancer drugs on ‘virtual patients’",
-      "lien": "https://sifted.eu/articles/exclusive-orakl-oncology-fundraise/",
-      "date": "2026-11-12",
-      "montant_texte": "$34m",
-      "montant_eur_estime": 30260000,
-      "pays_ok": false
-    },
-    {
-      "source": "Sifted",
-      "titre": "Drone startup Uforce raises $700m backed by Valor Equity Partners, UK National Wealth Fund",
-      "lien": "https://sifted.eu/articles/drone-startup-uforce-fundraise-uk-national-wealth-fund-scoop/",
-      "date": "2026-11-12",
-      "montant_texte": "$700m",
-      "montant_eur_estime": 623000000,
-      "pays_ok": false
-    },
-    {
-      "source": "Maddyness",
-      "titre": "Agile Robots : le géant allemand de la robotique lève 450 millions d'euros",
-      "lien": "https://www.maddyness.com/2026/11/12/agile-robots-le-geant-allemand-de-la-robotique-leve-450-millions-deuros/",
-      "date": "2026-11-12",
-      "montant_texte": "450 millions d'euros",
-      "montant_eur_estime": 450000000,
-      "pays_ok": false
-    },
-    {
-      "source": "FrenchWeb",
-      "titre": "AGILE ROBOTS lève 425 millions d’euros auprès de SOFTBANK et NVIDIA pour accélérer dans la Physical AI",
-      "lien": "https://www.frenchweb.fr/breaking-news/agile-robots-leve-425-millions-d-euros-aupres-de-softbank-et-nvidia-pour-accelerer-dans-la-physical-ai/a6075547-dc13-4525-84de-ac51832f9f3b?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
-      "date": "2026-11-12",
-      "montant_texte": "425 millions d’euros",
-      "montant_eur_estime": 425000000,
-      "pays_ok": true
     }
   ]
 }
