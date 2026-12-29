@@ -1,5 +1,5 @@
 {
-  "mis_a_jour": "2026-12-28T18:13:20+00:00",
+  "mis_a_jour": "2026-12-29T15:28:20+00:00",
   "attribution": "Données : Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu",
   "sources": [
     {
@@ -3293,6 +3293,24 @@
   "articles": [
     {
       "source": "EU-Startups",
+      "titre": "UK subsea DefenceTech firm Ray Systems secures €299.4k via a SAFE towards its €2.4 million funding target",
+      "lien": "https://www.eu-startups.com/2026/12/uk-subsea-defencetech-firm-ray-systems-secures-e299-4k-via-a-safe-towards-its-e2-4-million-funding-target/",
+      "date": "2026-12-29",
+      "montant_texte": "€299.4k",
+      "montant_eur_estime": 299400,
+      "pays_ok": false
+    },
+    {
+      "source": "EU-Startups",
+      "titre": "Milan’s MotorK announces €4.625 million share issue, meets key condition for €10 million first tranche of EIB financing",
+      "lien": "https://www.eu-startups.com/2026/12/milans-motork-announces-e4-625-million-share-issue-meets-key-condition-for-e10-million-first-tranche-of-eib-financing/",
+      "date": "2026-12-29",
+      "montant_texte": "€4.625 million",
+      "montant_eur_estime": 4625000,
+      "pays_ok": false
+    },
+    {
+      "source": "EU-Startups",
       "titre": "Oslo-based SomebodyMakeIt raises €570K in total funding, backed by Angry Birds’ Peter Vesterbacka",
       "lien": "https://www.eu-startups.com/2026/12/oslo-based-somebodymakeit-raises-e570k-in-total-funding-backed-by-angry-birds-peter-vesterbacka/",
       "date": "2026-12-28",
@@ -4270,15 +4288,6 @@
       "date": "2026-11-16",
       "montant_texte": "€18 million",
       "montant_eur_estime": 18000000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Germany’s NeuralSat raises €2.9 million to build a high-speed data network in space",
-      "lien": "https://www.eu-startups.com/2026/11/germanys-neuralsat-raises-e2-9-million-to-build-a-high-speed-data-network-in-space/",
-      "date": "2026-11-13",
-      "montant_texte": "€2.9 million",
-      "montant_eur_estime": 2900000,
       "pays_ok": false
     }
   ]
