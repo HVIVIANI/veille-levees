@@ -1,5 +1,5 @@
 {
-  "mis_a_jour": "2026-12-29T15:59:00+00:00",
+  "mis_a_jour": "2026-12-30T14:43:35+00:00",
   "attribution": "Données : Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu",
   "sources": [
     {
@@ -23,7 +23,7 @@
       "nom": "EU-Startups",
       "etat": "ok",
       "articles_lus": 10,
-      "articles_levees": 6
+      "articles_levees": 5
     },
     {
       "nom": "Sifted",
@@ -3291,6 +3291,42 @@
     }
   ],
   "articles": [
+    {
+      "source": "EU-Startups",
+      "titre": "UK-based System C brings in Carlyle as investor, with CVC keeping majority stake",
+      "lien": "https://www.eu-startups.com/2026/12/uk-based-system-c-brings-in-carlyle-as-investor-with-cvc-keeping-majority-stake/",
+      "date": "2026-12-30",
+      "montant_texte": null,
+      "montant_eur_estime": null,
+      "pays_ok": false
+    },
+    {
+      "source": "EU-Startups",
+      "titre": "Prague-based Orbit Capital reaches final close for Growth Debt Fund II at its hard cap of €120 million",
+      "lien": "https://www.eu-startups.com/2026/12/prague-based-orbit-capital-reaches-final-close-for-growth-debt-fund-ii-at-its-hard-cap-of-e120-million/",
+      "date": "2026-12-30",
+      "montant_texte": "€120 million",
+      "montant_eur_estime": 120000000,
+      "pays_ok": false
+    },
+    {
+      "source": "EU-Startups",
+      "titre": "Italy’s Space Factory raises €2.4 million to develop its satellite programme",
+      "lien": "https://www.eu-startups.com/2026/12/italys-space-factory-raises-e2-4-million-to-develop-its-satellite-programme/",
+      "date": "2026-12-30",
+      "montant_texte": "€2.4 million",
+      "montant_eur_estime": 2400000,
+      "pays_ok": false
+    },
+    {
+      "source": "EU-Startups",
+      "titre": "Germany’s HYTING secures €1.14 million EU grant to bring flameless hydrogen heating to factories",
+      "lien": "https://www.eu-startups.com/2026/12/germanys-hyting-secures-e1-14-million-eu-grant-to-bring-flameless-hydrogen-heating-to-factories/",
+      "date": "2026-12-30",
+      "montant_texte": "€1.14 million",
+      "montant_eur_estime": 1140000,
+      "pays_ok": false
+    },
     {
       "source": "EU-Startups",
       "titre": "UK subsea DefenceTech firm Ray Systems secures €299.4k via a SAFE towards its €2.4 million funding target",
