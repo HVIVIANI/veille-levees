@@ -1,5 +1,5 @@
 {
-  "mis_a_jour": "2026-12-30T15:35:22+00:00",
+  "mis_a_jour": "2026-12-31T14:55:41+00:00",
   "attribution": "Données : Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu",
   "sources": [
     {
@@ -23,7 +23,7 @@
       "nom": "EU-Startups",
       "etat": "ok",
       "articles_lus": 10,
-      "articles_levees": 5
+      "articles_levees": 7
     },
     {
       "nom": "Sifted",
@@ -33,6 +33,33 @@
     }
   ],
   "levees": [
+    {
+      "id": "460409A5-1F43-42E2-AE65-E16B11CA047D",
+      "date": "2026-12-31",
+      "entreprise": "Implanet",
+      "pays": "France",
+      "ville": "",
+      "secteurs": [
+        "Healthtech"
+      ],
+      "montant_eur": 4100000,
+      "stade": "Other",
+      "investisseurs": [
+        "China Merchants Bank",
+        "Sanyou (HK) International Medical Holding"
+      ],
+      "source": "eu-startups.com",
+      "confiance": "high",
+      "lien": "https://funding.tech.eu/deals/460409A5-1F43-42E2-AE65-E16B11CA047D",
+      "vue_le": "2026-12-31",
+      "presse": [
+        {
+          "source": "EU-Startups",
+          "titre": "French MedTech IMPLANET secures about €4.1 million for working capital and international expansion",
+          "lien": "https://www.eu-startups.com/2026/12/french-medtech-implanet-secures-about-e4-1-million-for-working-capital-and-international-expansion/"
+        }
+      ]
+    },
     {
       "id": "A109FBC4-AE2E-48FC-92E8-03C68FEFD692",
       "date": "2026-12-18",
@@ -3293,6 +3320,33 @@
   "articles": [
     {
       "source": "EU-Startups",
+      "titre": "Krakow-based intoDNA raises €1 million to deliver decision-grade insights into DNA damage and repair biology",
+      "lien": "https://www.eu-startups.com/2026/12/krakow-based-intodna-raises-e1-million-to-deliver-decision-grade-insights-into-dna-damage-and-repair-biology/",
+      "date": "2026-12-31",
+      "montant_texte": "€1 million",
+      "montant_eur_estime": 1000000,
+      "pays_ok": false
+    },
+    {
+      "source": "EU-Startups",
+      "titre": "French MedTech IMPLANET secures about €4.1 million for working capital and international expansion",
+      "lien": "https://www.eu-startups.com/2026/12/french-medtech-implanet-secures-about-e4-1-million-for-working-capital-and-international-expansion/",
+      "date": "2026-12-31",
+      "montant_texte": "€4.1 million",
+      "montant_eur_estime": 4100000,
+      "pays_ok": true
+    },
+    {
+      "source": "EU-Startups",
+      "titre": "Barcelona-based Vocals raises €1.3 million to bring its voice AI copilot to more maintenance technicians",
+      "lien": "https://www.eu-startups.com/2026/12/barcelona-based-vocals-raises-e1-3-million-to-bring-its-voice-ai-copilot-to-more-maintenance-technicians/",
+      "date": "2026-12-31",
+      "montant_texte": "€1.3 million",
+      "montant_eur_estime": 1300000,
+      "pays_ok": false
+    },
+    {
+      "source": "EU-Startups",
       "titre": "UK-based System C brings in Carlyle as investor, with CVC keeping majority stake",
       "lien": "https://www.eu-startups.com/2026/12/uk-based-system-c-brings-in-carlyle-as-investor-with-cvc-keeping-majority-stake/",
       "date": "2026-12-30",
@@ -3307,6 +3361,15 @@
       "date": "2026-12-30",
       "montant_texte": "€120 million",
       "montant_eur_estime": 120000000,
+      "pays_ok": false
+    },
+    {
+      "source": "EU-Startups",
+      "titre": "Physical AI startup Rerun reportedly raises €33 million as valuation nearly triples",
+      "lien": "https://www.eu-startups.com/2026/12/physical-ai-startup-rerun-reportedly-raises-e33-million-as-valuation-nearly-triples/",
+      "date": "2026-12-30",
+      "montant_texte": "€33 million",
+      "montant_eur_estime": 33000000,
       "pays_ok": false
     },
     {
