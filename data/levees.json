@@ -1,5 +1,5 @@
 {
-  "mis_a_jour": "2026-12-31T14:55:41+00:00",
+  "mis_a_jour": "2026-12-31T15:47:23+00:00",
   "attribution": "Données : Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu",
   "sources": [
     {
@@ -23,7 +23,7 @@
       "nom": "EU-Startups",
       "etat": "ok",
       "articles_lus": 10,
-      "articles_levees": 7
+      "articles_levees": 8
     },
     {
       "nom": "Sifted",
@@ -3335,6 +3335,15 @@
       "montant_texte": "€4.1 million",
       "montant_eur_estime": 4100000,
       "pays_ok": true
+    },
+    {
+      "source": "EU-Startups",
+      "titre": "British CleanTech scaleup Arenko raises €3.8 million as valuation approaches €82 million, filings reveal",
+      "lien": "https://www.eu-startups.com/2026/12/british-cleantech-scaleup-arenko-raises-e3-8-million-as-valuation-approaches-e82-million-filings-reveal/",
+      "date": "2026-12-31",
+      "montant_texte": "€3.8 million",
+      "montant_eur_estime": 3800000,
+      "pays_ok": false
     },
     {
       "source": "EU-Startups",
