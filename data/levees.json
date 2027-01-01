@@ -1,11 +1,11 @@
 {
-  "mis_a_jour": "2026-12-31T15:47:23+00:00",
+  "mis_a_jour": "2027-01-01T15:25:13+00:00",
   "attribution": "Données : Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu",
   "sources": [
     {
       "nom": "Tech.eu",
       "etat": "ok",
-      "levees": 33
+      "levees": 29
     },
     {
       "nom": "FrenchWeb",
@@ -23,7 +23,7 @@
       "nom": "EU-Startups",
       "etat": "ok",
       "articles_lus": 10,
-      "articles_levees": 8
+      "articles_levees": 7
     },
     {
       "nom": "Sifted",
@@ -3291,30 +3291,6 @@
       "lien": "https://www.maddyness.com/2026/11/17/ia-des-anciens-de-h-company-lancent-leur-startup-avec-une-levee-de-fonds-de-30-millions-de-dollars/",
       "montant_texte": "30 millions de dollars",
       "montant_eur_estime": 26700000
-    },
-    {
-      "date": "2026-11-16",
-      "titre": "Sofinnova Partners lève 725 millions d’euros pour son fonds Crossover II",
-      "source": "Maddyness",
-      "lien": "https://www.maddyness.com/2026/11/16/sofinnova-partners-leve-725-millions-deuros-pour-son-fonds-crossover-ii/",
-      "montant_texte": "725 millions d’euros",
-      "montant_eur_estime": 725000000
-    },
-    {
-      "date": "2026-11-16",
-      "titre": "PLURAL lève 1 milliard d’euros pour la deeptech européenne et renforce son ancrage à Paris",
-      "source": "FrenchWeb",
-      "lien": "https://www.frenchweb.fr/plural-leve-1-milliard-d-euros-pour-la-deeptech-europeenne-et-renforce-son-ancrage-a-paris/900000046?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-      "montant_texte": "1 milliard d’euros",
-      "montant_eur_estime": 1000000000
-    },
-    {
-      "date": "2026-11-16",
-      "titre": "Beyond NVIDIA: German startup Daisytuner raises €6 million to make AI run efficiently on any chip",
-      "source": "EU-Startups",
-      "lien": "https://www.eu-startups.com/2026/11/germanys-daisytuner-raises-e6-million-to-make-ai-models-run-faster-across-nvidia-amd-and-emerging-chips/",
-      "montant_texte": "€6 million",
-      "montant_eur_estime": 6000000
     }
   ],
   "articles": [
@@ -3338,7 +3314,7 @@
     },
     {
       "source": "EU-Startups",
-      "titre": "British CleanTech scaleup Arenko raises €3.8 million as valuation approaches €82 million, filings reveal",
+      "titre": "British CleanTech startup Arenko raises €3.8 million as valuation approaches €82 million, filings reveal",
       "lien": "https://www.eu-startups.com/2026/12/british-cleantech-scaleup-arenko-raises-e3-8-million-as-valuation-approaches-e82-million-filings-reveal/",
       "date": "2026-12-31",
       "montant_texte": "€3.8 million",
@@ -4307,96 +4283,6 @@
       "montant_texte": "425 millions d’euros",
       "montant_eur_estime": 425000000,
       "pays_ok": true
-    },
-    {
-      "source": "Maddyness",
-      "titre": "Sofinnova Partners lève 725 millions d’euros pour son fonds Crossover II",
-      "lien": "https://www.maddyness.com/2026/11/16/sofinnova-partners-leve-725-millions-deuros-pour-son-fonds-crossover-ii/",
-      "date": "2026-11-16",
-      "montant_texte": "725 millions d’euros",
-      "montant_eur_estime": 725000000,
-      "pays_ok": true
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Plural raises €1 billion to back frontier founders “capable of building Europe’s first trillion-dollar company”",
-      "lien": "https://www.eu-startups.com/2026/11/plural-raises-e1-billion-to-back-frontier-founders-capable-of-building-europes-first-trillion-dollar-company/",
-      "date": "2026-11-16",
-      "montant_texte": "€1 billion",
-      "montant_eur_estime": 1000000000,
-      "pays_ok": false
-    },
-    {
-      "source": "Sifted",
-      "titre": "Plural raises fresh €1bn fund to back ‘non-obvious companies’",
-      "lien": "https://sifted.eu/articles/plural-new-fund-e1bn/",
-      "date": "2026-11-16",
-      "montant_texte": "€1bn",
-      "montant_eur_estime": 1000000000,
-      "pays_ok": false
-    },
-    {
-      "source": "FrenchWeb",
-      "titre": "PLURAL lève 1 milliard d’euros pour la deeptech européenne et renforce son ancrage à Paris",
-      "lien": "https://www.frenchweb.fr/plural-leve-1-milliard-d-euros-pour-la-deeptech-europeenne-et-renforce-son-ancrage-a-paris/900000046?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-      "date": "2026-11-16",
-      "montant_texte": "1 milliard d’euros",
-      "montant_eur_estime": 1000000000,
-      "pays_ok": true
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Finland’s Intergrid announces €23.5 million to scale autonomous energy operations internationally",
-      "lien": "https://www.eu-startups.com/2026/11/finlands-intergrid-announces-e23-5-million-to-scale-autonomous-energy-operations-internationally/",
-      "date": "2026-11-16",
-      "montant_texte": "€23.5 million",
-      "montant_eur_estime": 23500000,
-      "pays_ok": false
-    },
-    {
-      "source": "Sifted",
-      "titre": "Exclusive: Italian robotics startup Mosaico raises €7.5m to tackle AI’s data problem",
-      "lien": "https://sifted.eu/articles/robotics-software-ai-funding-round-mosaico/",
-      "date": "2026-11-16",
-      "montant_texte": "€7.5m",
-      "montant_eur_estime": 7500000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Europe’s first electric motorcycle unicorn: Profitable Barcelona-based Stark Future raises over €150 million",
-      "lien": "https://www.eu-startups.com/2026/11/europes-first-electric-motorcycle-unicorn-profitable-barcelona-based-stark-future-raises-over-e150-million/",
-      "date": "2026-11-16",
-      "montant_texte": "€150 million",
-      "montant_eur_estime": 150000000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Beyond NVIDIA: German startup Daisytuner raises €6 million to make AI run efficiently on any chip",
-      "lien": "https://www.eu-startups.com/2026/11/germanys-daisytuner-raises-e6-million-to-make-ai-models-run-faster-across-nvidia-amd-and-emerging-chips/",
-      "date": "2026-11-16",
-      "montant_texte": "€6 million",
-      "montant_eur_estime": 6000000,
-      "pays_ok": true
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Barcelona-based Valeria raises €5.5 million to automate payroll and HR for high-turnover businesses",
-      "lien": "https://www.eu-startups.com/2026/11/barcelona-based-valeria-raises-e5-5-million-to-automate-payroll-and-hr-for-high-turnover-businesses/",
-      "date": "2026-11-16",
-      "montant_texte": "€5.5 million",
-      "montant_eur_estime": 5500000,
-      "pays_ok": false
-    },
-    {
-      "source": "EU-Startups",
-      "titre": "Alecto lands €18 million to scale its AI-powered law firm beyond property transactions",
-      "lien": "https://www.eu-startups.com/2026/11/alecto-lands-e18-million-to-scale-its-ai-powered-law-firm-beyond-property-transactions/",
-      "date": "2026-11-16",
-      "montant_texte": "€18 million",
-      "montant_eur_estime": 18000000,
-      "pays_ok": false
     }
   ]
 }
