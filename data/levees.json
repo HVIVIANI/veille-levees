@@ -1,11 +1,11 @@
 {
-  "mis_a_jour": "2027-01-01T16:07:16+00:00",
+  "mis_a_jour": "2027-01-02T14:04:33+00:00",
   "attribution": "Données : Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu",
   "sources": [
     {
       "nom": "Tech.eu",
       "etat": "ok",
-      "levees": 29
+      "levees": 26
     },
     {
       "nom": "FrenchWeb",
@@ -1182,18 +1182,7 @@
       "confiance": "high",
       "lien": "https://funding.tech.eu/deals/FE1D4DB6-FF6B-4445-B748-094E71D3F7E6",
       "vue_le": "2026-11-19",
-      "presse": [
-        {
-          "source": "Sifted",
-          "titre": "Robotics startup Genesis AI raises $500m backed by Nvidia",
-          "lien": "https://sifted.eu/articles/genesis-ai-raises-500m/"
-        },
-        {
-          "source": "FrenchWeb",
-          "titre": "GENESIS AI lève 425 millions d’euros pour déployer ses robots en usine",
-          "lien": "https://www.frenchweb.fr/genesis-ai-leve-425-millions-d-euros-pour-deployer-ses-robots-en-usine/900000051?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
-        }
-      ]
+      "presse": []
     },
     {
       "id": "1FEFA14A-2027-4C92-A695-D7B4757A63E8",
@@ -1223,13 +1212,7 @@
       "confiance": "high",
       "lien": "https://funding.tech.eu/deals/1FEFA14A-2027-4C92-A695-D7B4757A63E8",
       "vue_le": "2026-11-17",
-      "presse": [
-        {
-          "source": "FrenchWeb",
-          "titre": "Trois anciens de H COMPANY lèvent 25,5 millions d’euros pour REMANENCE",
-          "lien": "https://www.frenchweb.fr/trois-anciens-de-h-company-levent-25-5-millions-d-euros-pour-remanence/900000050?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
-        }
-      ]
+      "presse": []
     },
     {
       "id": "E8BF0AFF-99CD-442D-B051-FE66560CD070",
@@ -1251,13 +1234,7 @@
       "confiance": "high",
       "lien": "https://funding.tech.eu/deals/E8BF0AFF-99CD-442D-B051-FE66560CD070",
       "vue_le": "2026-11-17",
-      "presse": [
-        {
-          "source": "FrenchWeb",
-          "titre": "QLUSTER lève 4,7 millions d’euros pour développer un accélérateur quantique photonique",
-          "lien": "https://www.frenchweb.fr/qluster-leve-4-7-millions-d-euros-pour-developper-un-accelerateur-quantique-photonique/900000048?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article"
-        }
-      ]
+      "presse": []
     },
     {
       "id": "D447BA09-3820-4D9C-B350-A44B8441C168",
@@ -3283,14 +3260,6 @@
       "lien": "https://www.maddyness.com/2026/11/19/stryx-ai/",
       "montant_texte": "7,7 millions d'euros",
       "montant_eur_estime": 7700000
-    },
-    {
-      "date": "2026-11-17",
-      "titre": "IA : des anciens de H Company lancent leur startup avec une levée de fonds de 30 millions de dollars",
-      "source": "Maddyness",
-      "lien": "https://www.maddyness.com/2026/11/17/ia-des-anciens-de-h-company-lancent-leur-startup-avec-une-levee-de-fonds-de-30-millions-de-dollars/",
-      "montant_texte": "30 millions de dollars",
-      "montant_eur_estime": 26700000
     }
   ],
   "articles": [
@@ -4228,60 +4197,6 @@
       "date": "2026-11-18",
       "montant_texte": "7,3 M€",
       "montant_eur_estime": 7300000,
-      "pays_ok": true
-    },
-    {
-      "source": "FrenchWeb",
-      "titre": "Trois anciens de H COMPANY lèvent 25,5 millions d’euros pour REMANENCE",
-      "lien": "https://www.frenchweb.fr/trois-anciens-de-h-company-levent-25-5-millions-d-euros-pour-remanence/900000050?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-      "date": "2026-11-17",
-      "montant_texte": "25,5 millions d’euros",
-      "montant_eur_estime": 25500000,
-      "pays_ok": true
-    },
-    {
-      "source": "Sifted",
-      "titre": "Robotics startup Genesis AI raises $500m backed by Nvidia",
-      "lien": "https://sifted.eu/articles/genesis-ai-raises-500m/",
-      "date": "2026-11-17",
-      "montant_texte": "$500m",
-      "montant_eur_estime": 445000000,
-      "pays_ok": false
-    },
-    {
-      "source": "FrenchWeb",
-      "titre": "QLUSTER lève 4,7 millions d’euros pour développer un accélérateur quantique photonique",
-      "lien": "https://www.frenchweb.fr/qluster-leve-4-7-millions-d-euros-pour-developper-un-accelerateur-quantique-photonique/900000048?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-      "date": "2026-11-17",
-      "montant_texte": "4,7 millions d’euros",
-      "montant_eur_estime": 4700000,
-      "pays_ok": true
-    },
-    {
-      "source": "Sifted",
-      "titre": "Isomorphic Labs raises $5bn backed by Sequoia and A16z",
-      "lien": "https://sifted.eu/articles/isomorphic-labs-raises-5bn-backed-by-sequoia-and-a16z/",
-      "date": "2026-11-17",
-      "montant_texte": "$5bn",
-      "montant_eur_estime": 4450000000,
-      "pays_ok": false
-    },
-    {
-      "source": "Maddyness",
-      "titre": "IA : des anciens de H Company lancent leur startup avec une levée de fonds de 30 millions de dollars",
-      "lien": "https://www.maddyness.com/2026/11/17/ia-des-anciens-de-h-company-lancent-leur-startup-avec-une-levee-de-fonds-de-30-millions-de-dollars/",
-      "date": "2026-11-17",
-      "montant_texte": "30 millions de dollars",
-      "montant_eur_estime": 26700000,
-      "pays_ok": true
-    },
-    {
-      "source": "FrenchWeb",
-      "titre": "GENESIS AI lève 425 millions d’euros pour déployer ses robots en usine",
-      "lien": "https://www.frenchweb.fr/genesis-ai-leve-425-millions-d-euros-pour-deployer-ses-robots-en-usine/900000051?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-      "date": "2026-11-17",
-      "montant_texte": "425 millions d’euros",
-      "montant_eur_estime": 425000000,
       "pays_ok": true
     }
   ]
